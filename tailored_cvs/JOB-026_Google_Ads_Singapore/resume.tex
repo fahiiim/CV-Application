@@ -1,0 +1,123 @@
+\documentclass[9.5pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[a4paper,left=0.45in,right=0.45in,top=0.23in,bottom=0.23in]{geometry}
+\usepackage{hyperref}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{xcolor}
+
+\pagestyle{empty}
+\urlstyle{same}
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    urlcolor=blue!70!black
+}
+
+\titleformat{\section}
+  {\large\bfseries\uppercase}
+  {}{0em}
+  {}[\titlerule]
+
+\titlespacing*{\section}
+  {0pt}{1.8pt}{1.0pt}
+
+\setlist[itemize]{
+  noitemsep,
+  topsep=0.4pt,
+  partopsep=0pt,
+  parsep=0.15pt,
+  leftmargin=10pt
+}
+
+\begin{document}
+
+{\centering
+    {\Large \textbf{MD. FAHIM SARKER MRIDUL}}\\[1pt]
+    \textbf{Software Engineer - Distributed Systems, C++/Python Back-End, Full-Stack \& ML Serving}\\[1pt]
+    Dhaka, Bangladesh \;$\vert$\; \href{mailto:fahimsarker0805@gmail.com}{fahimsarker0805@gmail.com} \;$\vert$\; +880 1400-530058\\[1pt]
+    \href{https://fahimsarker.netlify.app}{fahimsarker.netlify.app} \;$\vert$\; \href{https://github.com/fahiiim}{github.com/fahiiim} \;$\vert$\; \href{https://linkedin.com/in/fahim153}{linkedin.com/in/fahim153}\par
+}
+
+\vspace{-4.5pt}
+\section*{Professional Summary}
+Software Engineer experienced in building low-latency C++ and Python back-end services, distributed data pipelines, and accessible TypeScript/React full-stack applications. Directed engineering of \textbf{20+ production systems} across real-time serving stacks ($<$120ms latency), offline asynchronous pipelines, and large-scale information retrieval. Proven algorithmic and systems rigor: \textbf{HackerRank Certified Software Engineer}, CLADOS Mars Rover C++/Linux telemetry engineer (\textbf{6th Worldwide, 1st in Asia}), and creator of \textbf{NeuroGebra} (9,000+ users) and \textbf{TypoFormer} (9.97ms ML serving).
+
+\section*{Technical Skills}
+\noindent
+\textbf{Languages \& Core CS:} Python, C/C++, TypeScript, JavaScript, SQL, Data Structures \& Algorithms, System Design\\
+\textbf{Back-End \& Distributed Systems:} FastAPI, REST APIs, Parallel/Async Pipelines (AWS SQS, ECS, Celery), PostgreSQL, Redis, POSIX Networking, Unix/Linux\\
+\textbf{Full-Stack \& Accessibility:} React, TypeScript, HTML5, CSS3, Tailwind CSS, Accessible/Responsive UI Design, Security (RBAC/JWT) \& Data Integrity\\
+\textbf{ML, Retrieval \& Infrastructure:} PyTorch, ONNX Runtime (INT8 Quantization), Information Retrieval (FAISS), Docker, Git, PyTest/Playwright, CI/CD
+
+\section*{Professional Experience}
+\noindent
+\textbf{SparkTech Agency} \hfill Dhaka, Bangladesh\\
+\textit{Mid-Level Software \& AI Systems Engineer} \hfill Sept 2025 - Present
+\begin{itemize}
+    \item Directed a 4-engineer team delivering \textbf{20+ production back-end, search, and full-stack systems}, taking ownership of architecture, SQL storage schemas, security/RBAC controls, testing, and CI/CD deployment.
+    \item Engineered high-throughput serving APIs and offline data pipelines with automated regression suites, Pydantic data integrity validation, and root-cause bottleneck fixes to sustain $<$120ms latency SLAs.
+    \item Reduced production deployment cycle time by \textbf{40\%} across Linux/AWS environments by standardizing multi-stage Docker builds, GitHub Actions CI/CD workflows, and automated integration tests.
+\end{itemize}
+\vspace{0.6pt}
+\noindent
+\textbf{GUB Mars Rover Team} \hfill Dhaka, Bangladesh\\
+\textit{Software Engineer - Embedded C/C++ \& Networking Systems} \hfill May 2024 - Aug 2025
+\begin{itemize}
+    \item Engineered low-latency \textbf{C/C++ and Python} telemetry services, parallel sensor pipelines, and real-time control loops over Unix/POSIX sockets for the CLADOS Mars rover, placing \textbf{6th Worldwide and 1st in Asia} at the 2026 Anatolian Rover Challenge.
+    \item Diagnosed and eliminated socket buffer bottlenecks and packet drops under burst telemetry loads, sustaining sub-15ms loop latency and end-to-end data integrity across noisy wireless channels.
+\end{itemize}
+\vspace{0.6pt}
+
+\section*{Live Projects}
+\noindent
+\textbf{RightRoute - Real-Time Serving Stack \& Offline Data Pipeline} \hfill \href{https://getrightroute.app}{getrightroute.app}
+\begin{itemize}
+    \item Architected a dual-path distributed system pairing a real-time FastAPI serving layer ($<$120ms API latency) with an offline \textbf{AWS SQS, auto-scaled ECS, and S3} data pipeline extracting complex records at \textbf{99\% accuracy}.
+    \item Enforced dead-letter queues, schema validation, and idempotent worker retries across distributed queues to guarantee fault tolerance and zero data loss during burst ingestion.
+\end{itemize}
+\vspace{0.6pt}
+\noindent
+\textbf{GoCustify - Full-Stack Web Platform \& Event-Driven Analytics} \hfill \href{https://gocustify.com}{gocustify.com}
+\begin{itemize}
+    \item Built a full-stack web application in \textbf{React, TypeScript, HTML5/CSS3, Tailwind CSS, and Python/FastAPI} with accessible, responsive analytics dashboards, PostgreSQL queries, and privacy-compliant RBAC security.
+    \item Engineered event-driven workflow automation integrating third-party billing, calendar, and webhook APIs with Celery workers to ensure high reliability and data integrity.
+\end{itemize}
+\vspace{0.6pt}
+\noindent
+\textbf{Casezys - Large-Scale Information Retrieval \& Grounded Search} \hfill \href{https://casezys.com}{casezys.com}
+\begin{itemize}
+    \item Engineered a sub-200ms semantic retrieval engine using FAISS dense vector indexing and AST structural chunking, guaranteeing \textbf{100\% citation integrity} and zero hallucination across dense statutory corpora.
+\end{itemize}
+\vspace{0.6pt}
+
+\section*{Open Source Contributions}
+\noindent
+\textbf{TypoFormer (TyPoTaKer) - Low-Latency ML Serving Engine} \hfill \href{https://huggingface.co/fahiiim/TypoFormer}{huggingface.co} $\vert$ \href{https://github.com/fahiiim/TyPoTaKer}{github.com}
+\begin{itemize}
+    \item Trained a 94M-parameter PyTorch Transformer from scratch and cut CPU serving latency to \textbf{9.97ms} (3.8$\times$ throughput speedup and $\sim$70\% memory reduction vs.\ FP32) via ONNX Runtime graph fusion and INT8 quantization.
+\end{itemize}
+\vspace{0.6pt}
+\noindent
+\textbf{NeuroGebra - Open-Source Computational Graph Library} \hfill \href{https://pypi.org/project/neurogebra/}{pypi.org} $\vert$ \href{https://neurogebra.readthedocs.io}{neurogebra.readthedocs.io}
+\begin{itemize}
+    \item Designed and published a Python mathematical compilation and graph visualization framework with automated PyTest CI coverage, adopted by \textbf{9,000+ engineers and researchers} globally.
+\end{itemize}
+\vspace{0.6pt}
+
+\section*{Education}
+\noindent
+\textbf{Green University of Bangladesh} \hfill Dhaka, Bangladesh\\
+\textit{Bachelor of Science in Computer Science \& Engineering (Major: AI \& ML)} \hfill Feb 2022 - Jan 2026
+
+\section*{Certifications \& Awards}
+\begin{itemize}
+    \item \textbf{AWS Certified AI Practitioner} - Amazon Web Services (AWS)
+    \item \textbf{HackerRank Certified Software Engineer} - Credential ID: \href{https://www.hackerrank.com/certificates/23731ba77521}{23731ba77521}
+    \item \textbf{Honors \& Awards:} 1st Runner-Up, Comilla Univ.\ Data Science Hackathon (Nov 2024) $\vert$ Best Innovation Award for ViolaShield (Jan 2025) $\vert$ Finalist, NSU FutureBuilders \& BUBT AI Competition
+\end{itemize}
+
+\end{document}
