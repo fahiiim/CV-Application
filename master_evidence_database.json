@@ -97,6 +97,19 @@
       ]
     },
     {
+      "company": "bdCalling Academy",
+      "role": "Machine Learning Instructor",
+      "dates": "Nov 2026 – Present",
+      "location": "Dhaka, Bangladesh",
+      "bullets": [
+        {
+          "text": "Instructs students and engineers in machine learning fundamentals, PyTorch/TensorFlow, data cleaning, SQL pipelines, model evaluation, and REST API deployment.",
+          "xyz": "Trains cohorts of aspiring ML engineers in end-to-end model development, feature engineering, evaluation metrics, and production deployment workflows.",
+          "categories": ["teaching", "ml", "pytorch", "tensorflow", "mentorship"]
+        }
+      ]
+    },
+    {
       "company": "GUB Mars Rover Team",
       "role": "Software Engineer — Embedded C/C++ & Telemetry Systems",
       "dates": "May 2024 – Aug 2025",
@@ -114,6 +127,19 @@
             "embedded",
             "control-loops"
           ]
+        }
+      ]
+    },
+    {
+      "company": "Freelance AI & Software Engineer",
+      "role": "Freelance ML & Backend Developer",
+      "dates": "Jan 2023 – Jun 2025",
+      "location": "Dhaka / Remote",
+      "bullets": [
+        {
+          "text": "Delivered end-to-end ML models, predictive analytics, SQL data pipelines, and Python API deployments for international clients.",
+          "xyz": "Designed and deployed client machine learning, NLP, and backend API solutions across 2.5 years of freelance engineering prior to full-time industry leadership.",
+          "categories": ["freelance", "ml", "python", "sql", "apis"]
         }
       ]
     }
@@ -386,9 +412,9 @@
       },
       "bullets": [
         "Architected an AI-powered healthcare SaaS platform (rateddocs.com) automating a 6-step statutory credential verification and document audit pipeline for international clinics, auditing licenses, sterilization protocols, and authentic case histories.",
+        "Built an automated fraudulent review detection system and an intelligent patient-provider recommendation system matching international patients with verified clinics based on procedure requirements, budget, and destination criteria.",
         "Engineered an automated computer vision cosmetic smile preview pipeline performing facial landmark alignment and realistic dental transformation rendering on patient photos.",
-        "Built high-concurrency FastAPI asynchronous backend microservices and decoupled background task queues, maintaining sub-120ms API latency under concurrent patient intake traffic.",
-        "Engineered an intelligent clinical candidacy matching and recommendation engine pairing international patients with verified providers based on procedure requirements, budget, and destination criteria."
+        "Built high-concurrency FastAPI asynchronous backend microservices and decoupled background task queues, maintaining sub-120ms API latency under concurrent patient intake traffic."
       ],
       "categories": [
         "saas",
@@ -396,6 +422,8 @@
         "computer-vision",
         "fastapi",
         "verification",
+        "fraud-detection",
+        "recommendation-system",
         "python",
         "cloud"
       ]
