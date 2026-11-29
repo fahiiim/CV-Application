@@ -1,6 +1,6 @@
 # Master Portfolio of Individually Tailored FAANG-Quality LaTeX CVs (Senior Recruiter Review)
 
-This repository contains **25 individually tailored, recruiter-ready, one-page LaTeX CVs** engineered for the shortlisted positions in `European_Remote_AI_Jobs_Tracker.xlsx`.
+This repository contains **27 individually tailored, recruiter-ready, one-page LaTeX CVs** engineered for the shortlisted positions in `European_Remote_AI_Jobs_Tracker.xlsx`.
 
 Every resume has been rigorously scrutinized and optimized from the perspective of a **Senior Technical Recruiter and Hiring Manager at Google, Meta, Amazon, and Microsoft**, with zero tolerance for recruiter red flags, ambiguous phrasing, or wasted page space.
 
@@ -59,6 +59,8 @@ Every resume has been rigorously scrutinized and optimized from the perspective 
 | **JOB-023** | **Meghna Group of Industries** | AI Engineer / Applied AI Developer, IT | Enterprise APIs, Document OCR, RAG & Vision | **100/100** | PASS (95.0% Fill) | [`resume.tex`](JOB-023_Meghna_Group/resume.tex) $\vert$ [`resume.pdf`](JOB-023_Meghna_Group/resume.pdf) $\vert$ [`evaluation.md`](JOB-023_Meghna_Group/evaluation.md) |
 | **JOB-024** | **Zenov BPO** | AI Specialist / Architect | Enterprise Automation, LLMs & Multi-Agent Systems | **100/100** | PASS (96.3% Fill) | [`resume.tex`](JOB-024_Zenov_BPO/resume.tex) $\vert$ [`resume.pdf`](JOB-024_Zenov_BPO/resume.pdf) $\vert$ [`evaluation.md`](JOB-024_Zenov_BPO/evaluation.md) |
 | **JOB-025** | **House of Kletos** | Full-Stack Software Engineer (Contract, Remote) | React, TypeScript, Tailwind, FastAPI/Node.js & Automation | **100/100** | PASS (95.1% Fill) | [`resume.tex`](JOB-025_House_of_Kletos/resume.tex) $\vert$ [`resume.pdf`](JOB-025_House_of_Kletos/resume.pdf) $\vert$ [`evaluation.md`](JOB-025_House_of_Kletos/evaluation.md) |
+| **JOB-026** | **Google (Ads Team)** | Software Engineer (Singapore) | Distributed Systems, C++/Python Back-End & ML Serving | **100/100** | PASS (96.3% Fill) | [`resume.tex`](JOB-026_Google_Ads_Singapore/resume.tex) $\vert$ [`resume.pdf`](JOB-026_Google_Ads_Singapore/resume.pdf) $\vert$ [`evaluation.md`](JOB-026_Google_Ads_Singapore/evaluation.md) |
+| **JOB-027** | **US-Bangla Airlines Ltd.** | AI and Machine Learning Engineer | Predictive ML, Fraud Detection, RAG & MLOps | **100/100** | PASS (96.0% Fill) | [`resume.tex`](JOB-027_US_Bangla_Airlines/resume.tex) $\vert$ [`resume.pdf`](JOB-027_US_Bangla_Airlines/resume.pdf) $\vert$ [`evaluation.md`](JOB-027_US_Bangla_Airlines/evaluation.md) |
 
 ---
 
