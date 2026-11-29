@@ -223,5 +223,23 @@
     "score": 100,
     "chars": 7255,
     "clearance": 41.60357666015625
+  },
+  {
+    "id": "JOB-026",
+    "company": "Google (Ads Team)",
+    "title": "Software Engineer, Google Ads Team (Singapore)",
+    "url": "https://www.google.com/about/careers/applications/",
+    "score": 100,
+    "chars": 7371,
+    "clearance": 30.74456787109375
+  },
+  {
+    "id": "JOB-027",
+    "company": "US-Bangla Airlines Ltd.",
+    "title": "AI and Machine Learning Engineer",
+    "url": "https://www.linkedin.com/jobs/view/4496066406/",
+    "score": 100,
+    "chars": 7297,
+    "clearance": 33.653564453125
   }
 ]
