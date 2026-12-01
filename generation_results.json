@@ -307,5 +307,14 @@
     "score": 100,
     "chars": 7340,
     "clearance": 33.26556396484375
+  },
+  {
+    "id": "JOB-029",
+    "company": "Nagorik",
+    "title": "Machine Learning Engineer",
+    "url": "https://nagorik.tech",
+    "score": 100,
+    "chars": 7227,
+    "clearance": 45.2205810546875
   }
 ]
