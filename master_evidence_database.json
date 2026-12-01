@@ -165,14 +165,14 @@
       "bullets": [
         "Mercator Frontier & JIT Search Gateway: Architected an async dual-path crawler decoupling a Mercator two-tier Frontier Scheduler (K priority front queues + per-host FIFO back queues) from a live Search Gateway with domain-diverse JIT parallel bursting.",
         "Probabilistic Deduplication & Politeness: Eliminated redundant network I/O and infinite URL traps across concurrent domains via O(1) Cuckoo/Bloom URL filters (<2 bytes/URL, <0.1% FPR), 64-bit SimHash (Hamming distance <= 3), and per-host robots.txt token-bucket rate limiters.",
-        "3-Stage Waterfall & Anti-Bot Evasion: Cut headless Chromium CPU/RAM overhead by >80% on dynamic targets via a 3-stage waterfall (Stage 1: sub-50ms curl_cffi HTTP/2 TLS/JA3 fetch; Stage 2: zero-browser SSR JSON hydration extraction; Stage 3: Playwright + CDP aborting media/font/CSS with adaptive 429/503 Retry-After backoff).",
+        "3-Stage Waterfall & Dynamic Rendering Optimization: Cut headless Chromium CPU/RAM overhead by >80% on dynamic targets via a 3-stage waterfall (Stage 1: sub-50ms HTTP/2 TLS fetch; Stage 2: zero-browser SSR JSON hydration extraction; Stage 3: Playwright + CDP aborting media/font/CSS with adaptive 429/503 Retry-After backoff).",
         "Sub-50ms Hybrid Search & Telemetry: Delivered low-latency hybrid retrieval by combining Turso (libSQL) FTS5 BM25 scoring with dense vectors via Reciprocal Rank Fusion (RRF), freshness-weighted recrawl scheduling, a real-time Observatory UI, and automated GitHub Actions CI/CD migrations."
       ],
       "categories": [
         "distributed-systems",
         "crawling",
         "search",
-        "anti-bot",
+        "rendering-optimization",
         "typescript",
         "python",
         "performance",
@@ -237,7 +237,8 @@
     },
     {
       "name": "RightRoute",
-      "subtitle": "Automated Document Extraction & Spatial Routing Engine",
+      "subtitle": "Patent-Pending AI-Processing & Spatial Document Routing Engine",
+      "patent_status": "Patent-Pending solution for AI-processing",
       "tech": [
         "Python",
         "AWS Textract",
@@ -251,7 +252,7 @@
         "github": "https://github.com/fahiiim/Right-Route-App-OCR-Module"
       },
       "bullets": [
-        "Automated the extraction and processing of complex U.S. permit documents into structured route data via AWS Textract and custom OCR parsing, reducing manual document interpretation and enabling a live navigation product to consume permit-specific routing information with 99% accuracy."
+        "Architected a Patent-Pending AI-processing solution automating the extraction and validation of complex U.S. permit documents into structured route data via AWS Textract and custom OCR parsing, achieving 99% extraction accuracy on live commercial workloads."
       ],
       "categories": [
         "document-ai",
