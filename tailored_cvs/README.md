@@ -1,6 +1,6 @@
 # Master Portfolio of Individually Tailored FAANG-Quality LaTeX CVs (Senior Recruiter Review)
 
-This repository contains **28 individually tailored, recruiter-ready, one-page LaTeX CVs** engineered for the shortlisted positions in `European_Remote_AI_Jobs_Tracker.xlsx`.
+This repository contains **29 individually tailored, recruiter-ready, one-page LaTeX CVs** engineered for the shortlisted positions in `European_Remote_AI_Jobs_Tracker.xlsx`.
 
 Every resume has been rigorously scrutinized and optimized from the perspective of a **Senior Technical Recruiter and Hiring Manager at Google, Meta, Amazon, and Microsoft**, with zero tolerance for recruiter red flags, ambiguous phrasing, or wasted page space.
 
@@ -62,6 +62,7 @@ Every resume has been rigorously scrutinized and optimized from the perspective 
 | **JOB-026** | **Google (Ads Team)** | Software Engineer (Singapore) | Distributed Systems, C++/Python Back-End & ML Serving | **100/100** | PASS (96.3% Fill) | [`resume.tex`](JOB-026_Google_Ads_Singapore/resume.tex) $\vert$ [`resume.pdf`](JOB-026_Google_Ads_Singapore/resume.pdf) $\vert$ [`evaluation.md`](JOB-026_Google_Ads_Singapore/evaluation.md) |
 | **JOB-027** | **US-Bangla Airlines Ltd.** | AI and Machine Learning Engineer | Predictive ML, Fraud Detection, RAG & MLOps | **100/100** | PASS (96.0% Fill) | [`resume.tex`](JOB-027_US_Bangla_Airlines/resume.tex) $\vert$ [`resume.pdf`](JOB-027_US_Bangla_Airlines/resume.pdf) $\vert$ [`evaluation.md`](JOB-027_US_Bangla_Airlines/evaluation.md) |
 | **JOB-028** | **Genofax** | Software Engineer - AI/ML | Statistical ML, Healthcare AI, RAG & Context Engineering | **100/100** | PASS (96.0% Fill) | [`resume.tex`](JOB-028_Genofax/resume.tex) $\vert$ [`resume.pdf`](JOB-028_Genofax/resume.pdf) $\vert$ [`evaluation.md`](JOB-028_Genofax/evaluation.md) |
+| **JOB-029** | **Nagorik** | Machine Learning Engineer | Production ML, MLOps, Streaming & LLM Systems | **100/100** | PASS (94.6% Fill) | [`resume.tex`](JOB-029_Nagorik/resume.tex) $\vert$ [`resume.pdf`](JOB-029_Nagorik/resume.pdf) $\vert$ [`evaluation.md`](JOB-029_Nagorik/evaluation.md) |
 
 ---
 
