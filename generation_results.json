@@ -325,5 +325,23 @@
     "score": 100,
     "chars": 6974,
     "clearance": 58.35260009765625
+  },
+  {
+    "id": "JOB-031",
+    "company": "AI Engineering (Master)",
+    "title": "AI Engineer - LLM Systems, Agentic Workflows & RAG",
+    "url": "https://fahimsarker.netlify.app",
+    "score": 100,
+    "chars": 7270,
+    "clearance": 58.23358154296875
+  },
+  {
+    "id": "JOB-032",
+    "company": "Machine Learning Engineering (Master)",
+    "title": "Machine Learning Engineer - Predictive ML, Deep Learning & MLOps",
+    "url": "https://fahimsarker.netlify.app",
+    "score": 100,
+    "chars": 7237,
+    "clearance": 45.72760009765625
   }
 ]
