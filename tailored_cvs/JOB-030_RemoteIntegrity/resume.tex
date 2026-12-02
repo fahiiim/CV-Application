@@ -1,0 +1,125 @@
+\documentclass[9.5pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[a4paper,left=0.45in,right=0.45in,top=0.22in,bottom=0.22in]{geometry}
+\usepackage{hyperref}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{xcolor}
+
+\pagestyle{empty}
+\urlstyle{same}
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    urlcolor=blue!70!black
+}
+
+\titleformat{\section}
+  {\large\bfseries\uppercase}
+  {}{0em}
+  {}[\titlerule]
+
+\titlespacing*{\section}
+  {0pt}{1.6pt}{0.9pt}
+
+\setlist[itemize]{
+  noitemsep,
+  topsep=0.35pt,
+  partopsep=0pt,
+  parsep=0.12pt,
+  leftmargin=10pt
+}
+
+\begin{document}
+
+{\centering
+    {\Large \textbf{MD. FAHIM SARKER MRIDUL}}\\[1pt]
+    \textbf{AI Engineer - Production LLMs, RAG Pipelines, Async Python APIs \& Cloud Deployment}\\[1pt]
+    Dhaka, Bangladesh \;$\vert$\; \href{mailto:fahimsarker0805@gmail.com}{fahimsarker0805@gmail.com} \;$\vert$\; +880 1400-530058\\[1pt]
+    \href{https://fahimsarker.netlify.app}{fahimsarker.netlify.app} \;$\vert$\; \href{https://github.com/fahiiim}{github.com/fahiiim} \;$\vert$\; \href{https://linkedin.com/in/fahim153}{linkedin.com/in/fahim153}\par
+}
+
+\vspace{-4.5pt}
+\section*{Professional Summary}
+Hands-on AI Engineer specializing in designing, fine-tuning, and scaling production LLM applications, deterministic RAG pipelines, and low-latency asynchronous APIs. Directed a 4-engineer team shipping \textbf{20+ production AI systems} for U.S. and European clients at SparkTech Agency and serves as Machine Learning Instructor at bdCalling Academy. Proficient in Python, PyTorch, TensorFlow, FastAPI, Docker, AWS, and vector databases (FAISS, pgvector, Qdrant). Fluent in written and spoken English (author of open-source developer docs for 9,000+ users) with full availability for \textbf{U.S. EST working hours}.
+
+\section*{Technical Skills}
+\noindent
+\textbf{AI, LLMs \& Fine-Tuning:} Python, PyTorch, TensorFlow, Transformer Fine-Tuning, OpenAI/LLM APIs, Prompt Engineering, LangChain, ONNX Runtime (INT8 Cost/Latency Optimization)\\
+\textbf{RAG \& Vector Databases:} RAG Pipelines, Vector Search (FAISS, pgvector, Qdrant/Pinecone), Embeddings, AST Chunking, Context Grounding, Automated Evaluation Harnesses\\
+\textbf{APIs, Cloud \& MLOps:} FastAPI, Flask, Async REST APIs, Pydantic, PostgreSQL, Redis, Docker (Multi-stage), AWS (ECS, SQS, S3, Lambda), GitHub Actions CI/CD, Git, PyTest
+
+\section*{Professional Experience}
+\noindent
+\textbf{SparkTech Agency} \hfill Dhaka, Bangladesh\\
+\textit{Mid-Level Software \& AI Systems Engineer} \hfill Sept 2025 - Present
+\begin{itemize}
+    \item Directed a 4-engineer team building and shipping \textbf{20+ production AI, RAG, and backend systems} for U.S. and European stakeholders, owning architecture, database integration, and cloud deployment.
+    \item Built automated LLM/RAG evaluation harnesses, latency monitoring, and strict \textbf{Pydantic} schema validation, optimizing accuracy, retrieval precision, inference cost, and sub-120ms API reliability.
+    \item Cut staging-to-production deployment cycle time by \textbf{40\%} across AWS environments by standardizing multi-stage Docker builds, GitHub Actions CI/CD pipelines, and automated PyTest suites.
+\end{itemize}
+\vspace{0.5pt}
+\noindent
+\textbf{bdCalling Academy} \hfill Dhaka, Bangladesh\\
+\textit{Machine Learning Instructor (Part-Time)} \hfill Nov 2026 - Present
+\begin{itemize}
+    \item Instruct cohorts in English on end-to-end AI/ML systems covering PyTorch, TensorFlow, model evaluation, prompt design, and production FastAPI/Docker deployment.
+\end{itemize}
+\vspace{0.5pt}
+\noindent
+\textbf{GUB Mars Rover Team} \hfill Dhaka, Bangladesh\\
+\textit{Software Engineer - Embedded C/C++ \& Telemetry Systems} \hfill May 2024 - Aug 2025
+\begin{itemize}
+    \item Engineered low-latency Python and C/C++ telemetry pipelines and real-time socket services for the CLADOS Mars rover, placing \textbf{6th Worldwide and 1st in Asia} at the 2026 Anatolian Rover Challenge.
+\end{itemize}
+\vspace{0.5pt}
+
+\section*{Live Projects}
+\noindent
+\textbf{Casezys - Production RAG Pipeline \& Context Grounding Engine} \hfill \href{https://casezys.com}{casezys.com}
+\begin{itemize}
+    \item Architected a scalable RAG search application using LangChain, FAISS vector indexing, and deterministic AST chunking, achieving \textbf{100\% answer relevance}, zero hallucination, and $<$200ms retrieval latency.
+\end{itemize}
+\vspace{0.5pt}
+\noindent
+\textbf{RightRoute - Patent-Pending AI-Processing \& Async Cloud API} \hfill \href{https://getrightroute.app}{getrightroute.app}
+\begin{itemize}
+    \item Built a \textbf{Patent-Pending AI-processing solution} decoupling synchronous FastAPI REST endpoints ($<$120ms) from async AWS SQS/ECS/S3 workers, achieving \textbf{99\% extraction precision} at scale.
+\end{itemize}
+\vspace{0.5pt}
+\noindent
+\textbf{GoCustify - Conversational LLM Workflows \& Enterprise Integration} \hfill \href{https://gocustify.com}{gocustify.com}
+\begin{itemize}
+    \item Engineered production LLM virtual assistants and SmartFlow automation pipelines integrated with PostgreSQL records, webhooks, and FastAPI microservices replacing manual business workflows.
+\end{itemize}
+\vspace{0.5pt}
+
+\section*{Open Source Contributions}
+\noindent
+\textbf{TypoFormer (TyPoTaKer) - Transformer Fine-Tuning \& Cost/Latency Optimization} \hfill \href{https://huggingface.co/fahiiim/TypoFormer}{huggingface.co} $\vert$ \href{https://github.com/fahiiim/TyPoTaKer}{github.com}
+\begin{itemize}
+    \item Trained a 94M-parameter PyTorch Transformer from scratch and cut serving latency to \textbf{9.97ms} on CPU (3.8$\times$ speedup, $\sim$70\% memory/cost reduction vs.\ FP32) via ONNX Runtime graph fusion and INT8 quantization.
+\end{itemize}
+\vspace{0.5pt}
+\noindent
+\textbf{NeuroGebra - Open-Source AI Framework \& Technical Documentation} \hfill \href{https://pypi.org/project/neurogebra/}{pypi.org} $\vert$ \href{https://neurogebra.readthedocs.io}{neurogebra.readthedocs.io}
+\begin{itemize}
+    \item Authored comprehensive English technical documentation and published a Python framework integrating PyTorch/TensorFlow, adopted by \textbf{9,000+ engineers and researchers} globally.
+\end{itemize}
+\vspace{0.5pt}
+
+\section*{Education}
+\noindent
+\textbf{Green University of Bangladesh} \hfill Dhaka, Bangladesh\\
+\textit{Bachelor of Science in Computer Science \& Engineering (Major: AI \& ML)} \hfill Feb 2022 - Jan 2026
+
+\section*{Certifications \& Awards}
+\begin{itemize}
+    \item \textbf{AWS Certified AI Practitioner} - Amazon Web Services (AWS) $\vert$ \textbf{HackerRank Certified Software Engineer} - ID: \href{https://www.hackerrank.com/certificates/23731ba77521}{23731ba77521}
+    \item \textbf{Honors \& Awards:} 1st Runner-Up, Comilla Univ.\ Data Science Hackathon (Nov 2024) $\vert$ Best Innovation Award for ViolaShield (Jan 2025) $\vert$ Finalist, NSU FutureBuilders \& BUBT AI Competition
+\end{itemize}
+
+\end{document}
