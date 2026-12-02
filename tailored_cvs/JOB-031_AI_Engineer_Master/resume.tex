@@ -1,0 +1,126 @@
+\documentclass[9.5pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[a4paper,left=0.45in,right=0.45in,top=0.22in,bottom=0.22in]{geometry}
+\usepackage{hyperref}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{xcolor}
+
+\pagestyle{empty}
+\urlstyle{same}
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    urlcolor=blue!70!black
+}
+
+\titleformat{\section}
+  {\large\bfseries\uppercase}
+  {}{0em}
+  {}[\titlerule]
+
+\titlespacing*{\section}
+  {0pt}{1.6pt}{0.9pt}
+
+\setlist[itemize]{
+  noitemsep,
+  topsep=0.35pt,
+  partopsep=0pt,
+  parsep=0.12pt,
+  leftmargin=10pt
+}
+
+\begin{document}
+
+{\centering
+    {\Large \textbf{MD. FAHIM SARKER MRIDUL}}\\[1pt]
+    \textbf{AI Engineer - LLM Systems, Agentic Workflows, RAG \& Production AI Microservices}\\[1pt]
+    Dhaka, Bangladesh \;$\vert$\; \href{mailto:fahimsarker0805@gmail.com}{fahimsarker0805@gmail.com} \;$\vert$\; +880 1400-530058\\[1pt]
+    \href{https://fahimsarker.netlify.app}{fahimsarker.netlify.app} \;$\vert$\; \href{https://github.com/fahiiim}{github.com/fahiiim} \;$\vert$\; \href{https://linkedin.com/in/fahim153}{linkedin.com/in/fahim153}\par
+}
+
+\vspace{-4.5pt}
+\section*{Professional Summary}
+AI Engineer specializing in designing, evaluating, and shipping production Generative AI applications, multi-agent tool-calling workflows, deterministic RAG architectures, and real-time voice/multimodal AI systems. Directed a 4-engineer team delivering \textbf{20+ production AI systems} across U.S. and European clients at SparkTech Agency and serves as Machine Learning Instructor at bdCalling Academy. Deep expertise in Python, FastAPI async microservices, LangChain/LangGraph, vector databases (FAISS, pgvector, Qdrant), context engineering, Docker, AWS cloud, and automated evaluation harnesses.
+
+\section*{Technical Skills}
+\noindent
+\textbf{LLMs, RAG \& Agentic AI:} OpenAI/Anthropic/Gemini APIs, LangChain, LangGraph State Machines, Function Calling / Tool-Use, Vector DBs (FAISS, pgvector, Qdrant), Context Engineering, Token Management\\
+\textbf{Multimodal \& Speech AI:} Real-Time Voice Agents (SIP/VoIP, 8 kHz G.711, VAD/ASR/TTS), Computer Vision OCR (AWS Textract, OpenCV), Swin Transformer (XAI)\\
+\textbf{Backend, Cloud \& EvalOps:} Python (Asyncio), FastAPI, Pydantic Schema Validation, PostgreSQL, Redis, AWS (ECS, SQS, S3, Lambda), Docker, CI/CD, Automated RAG Eval Harnesses, Langfuse/W\&B
+
+\section*{Professional Experience}
+\noindent
+\textbf{SparkTech Agency} \hfill Dhaka, Bangladesh\\
+\textit{Mid-Level Software \& AI Systems Engineer} \hfill Sept 2025 - Present
+\begin{itemize}
+    \item Directed a 4-engineer systems team shipping \textbf{20+ production AI systems} (autonomous RAG agents, real-time voice bots, high-concurrency OCR pipelines) from architecture design through cloud deployment.
+    \item Engineered automated CI evaluation and regression harnesses for production LLM/RAG workflows, enforcing retrieval precision/recall thresholds, strict \textbf{Pydantic} validation, $<$120ms latency SLAs, and fallback routing.
+    \item Cut deployment cycle times by \textbf{40\%} across AWS environments by standardizing multi-stage Docker builds, GitHub Actions CI/CD workflows, and trace-level observability.
+\end{itemize}
+\vspace{0.5pt}
+\noindent
+\textbf{bdCalling Academy} \hfill Dhaka, Bangladesh\\
+\textit{Machine Learning Instructor (Part-Time)} \hfill Nov 2026 - Present
+\begin{itemize}
+    \item Teach cohorts end-to-end AI engineering covering LLM integrations, prompt engineering, PyTorch/TensorFlow workflows, SQL data pipelines, and containerized FastAPI deployment.
+\end{itemize}
+\vspace{0.5pt}
+\noindent
+\textbf{GUB Mars Rover Team} \hfill Dhaka, Bangladesh\\
+\textit{Software Engineer - Embedded C/C++ \& Telemetry Systems} \hfill May 2024 - Aug 2025
+\begin{itemize}
+    \item Engineered low-latency \textbf{Python and C/C++} telemetry daemons, sensor fusion, and real-time control loops over POSIX sockets for the CLADOS Mars rover, placing \textbf{6th Worldwide and 1st in Asia} at the 2026 Anatolian Rover Challenge.
+\end{itemize}
+\vspace{0.5pt}
+
+\section*{Live Projects}
+\noindent
+\textbf{GoCustify - Real-Time Voice AI \& SmartFlow Agentic Platform} \hfill \href{https://gocustify.com}{gocustify.com}
+\begin{itemize}
+    \item Architected a real-time conversational voice agent bridging \textbf{Telnyx SIP/VoIP WebSockets} over 8 kHz G.711 $\mu$-law audio with early DTMF barge-in IVR routing and sentence chunking for low Time-to-First-Audio.
+    \item Built the SmartFlow voice-to-workflow engine translating natural speech into executable multi-step API actions (invoicing, scheduling, e-signing, pipeline updates) backed by FastAPI and PostgreSQL.
+\end{itemize}
+\vspace{0.5pt}
+\noindent
+\textbf{Casezys - Enterprise RAG Architecture \& Context Grounding} \hfill \href{https://casezys.com}{casezys.com}
+\begin{itemize}
+    \item Engineered a production RAG engine using LangChain, FAISS dense vector indexing, AST structural chunking, and strict \textbf{context engineering}, enforcing \textbf{100\% citation grounding} and sub-200ms retrieval.
+\end{itemize}
+\vspace{0.5pt}
+\noindent
+\textbf{RightRoute - Patent-Pending AI-Processing \& Async Cloud Pipeline} \hfill \href{https://getrightroute.app}{getrightroute.app}
+\begin{itemize}
+    \item Architected a \textbf{Patent-Pending AI-processing solution} automating document extraction via \textbf{AWS Textract} and NLP parsers (\textbf{99\% accuracy}), decoupling $<$120ms FastAPI endpoints via AWS SQS/ECS/S3 workers.
+\end{itemize}
+\vspace{0.5pt}
+
+\section*{Open Source Contributions}
+\noindent
+\textbf{TypoFormer (TyPoTaKer) - Low-Latency Neural Inference Engine} \hfill \href{https://huggingface.co/fahiiim/TypoFormer}{huggingface.co} $\vert$ \href{https://github.com/fahiiim/TyPoTaKer}{github.com}
+\begin{itemize}
+    \item Trained a \textbf{94M-parameter} Transformer from scratch in PyTorch, achieving \textbf{9.97ms CPU inference latency} (3.8$\times$ speedup, $\sim$70\% RAM reduction vs.\ FP32) via ONNX Runtime graph fusion and INT8 quantization.
+\end{itemize}
+\vspace{0.5pt}
+\noindent
+\textbf{NeuroGebra - Open-Source Symbolic-Neural Framework} \hfill \href{https://pypi.org/project/neurogebra/}{pypi.org} $\vert$ \href{https://neurogebra.readthedocs.io}{neurogebra.readthedocs.io}
+\begin{itemize}
+    \item Published a Python framework for computational graph compilation and visualization with full CI test coverage, adopted by \textbf{9,000+ engineers and researchers} globally.
+\end{itemize}
+\vspace{0.5pt}
+
+\section*{Education}
+\noindent
+\textbf{Green University of Bangladesh} \hfill Dhaka, Bangladesh\\
+\textit{Bachelor of Science in Computer Science \& Engineering (Major: AI \& ML)} \hfill Feb 2022 - Jan 2026
+
+\section*{Certifications \& Awards}
+\begin{itemize}
+    \item \textbf{AWS Certified AI Practitioner} - Amazon Web Services (AWS) $\vert$ \textbf{HackerRank Certified Software Engineer} - ID: \href{https://www.hackerrank.com/certificates/23731ba77521}{23731ba77521}
+    \item \textbf{Honors \& Awards:} 1st Runner-Up, Comilla Univ.\ Data Science Hackathon (Nov 2024) $\vert$ Best Innovation Award for ViolaShield (Jan 2025) $\vert$ Finalist, NSU FutureBuilders \& BUBT AI Competition
+\end{itemize}
+
+\end{document}
