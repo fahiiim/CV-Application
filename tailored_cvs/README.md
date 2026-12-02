@@ -1,6 +1,6 @@
 # Master Portfolio of Individually Tailored FAANG-Quality LaTeX CVs (Senior Recruiter Review)
 
-This repository contains **30 individually tailored, recruiter-ready, one-page LaTeX CVs** engineered for the shortlisted positions in `European_Remote_AI_Jobs_Tracker.xlsx`.
+This repository contains **32 individually tailored, recruiter-ready, one-page LaTeX CVs** engineered for the shortlisted positions in `European_Remote_AI_Jobs_Tracker.xlsx`.
 
 Every resume has been rigorously scrutinized and optimized from the perspective of a **Senior Technical Recruiter and Hiring Manager at Google, Meta, Amazon, and Microsoft**, with zero tolerance for recruiter red flags, ambiguous phrasing, or wasted page space.
 
@@ -64,6 +64,8 @@ Every resume has been rigorously scrutinized and optimized from the perspective 
 | **JOB-028** | **Genofax** | Software Engineer - AI/ML | Statistical ML, Healthcare AI, RAG & Context Engineering | **100/100** | PASS (96.0% Fill) | [`resume.tex`](JOB-028_Genofax/resume.tex) $\vert$ [`resume.pdf`](JOB-028_Genofax/resume.pdf) $\vert$ [`evaluation.md`](JOB-028_Genofax/evaluation.md) |
 | **JOB-029** | **Nagorik** | Machine Learning Engineer | Production ML, MLOps, Streaming & LLM Systems | **100/100** | PASS (94.6% Fill) | [`resume.tex`](JOB-029_Nagorik/resume.tex) $\vert$ [`resume.pdf`](JOB-029_Nagorik/resume.pdf) $\vert$ [`evaluation.md`](JOB-029_Nagorik/evaluation.md) |
 | **JOB-030** | **RemoteIntegrity** | AI Engineer (U.S. EST) | Production LLMs, RAG Pipelines, FastAPI & AWS Cloud | **100/100** | PASS (93.1% Fill) | [`resume.tex`](JOB-030_RemoteIntegrity/resume.tex) $\vert$ [`resume.pdf`](JOB-030_RemoteIntegrity/resume.pdf) $\vert$ [`evaluation.md`](JOB-030_RemoteIntegrity/evaluation.md) |
+| **JOB-031** | **AI Engineering (Master)** | AI Engineer | LLMs, Agentic Workflows, RAG & AI Microservices | **100/100** | PASS (93.1% Fill) | [`resume.tex`](JOB-031_AI_Engineer_Master/resume.tex) $\vert$ [`resume.pdf`](JOB-031_AI_Engineer_Master/resume.pdf) $\vert$ [`evaluation.md`](JOB-031_AI_Engineer_Master/evaluation.md) |
+| **JOB-032** | **Machine Learning Engineering (Master)** | Machine Learning Engineer | Predictive ML, Deep Learning, Optimization & MLOps | **100/100** | PASS (94.6% Fill) | [`resume.tex`](JOB-032_ML_Engineer_Master/resume.tex) $\vert$ [`resume.pdf`](JOB-032_ML_Engineer_Master/resume.pdf) $\vert$ [`evaluation.md`](JOB-032_ML_Engineer_Master/evaluation.md) |
 
 ---
 
