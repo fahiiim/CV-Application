@@ -295,8 +295,20 @@
     "headline": "AI Engineer - NLP, LLM Applications, Model Evaluation & Cloud Deployment",
     "score": 94,
     "status": "PASS (1 Page)",
-    "chars": 6488,
+    "chars": 6526,
     "folder": "JOB-033_Neufast",
-    "clearance": 45.23468017578125
+    "clearance": 48.1536865234375
+  },
+  {
+    "id": "JOB-034",
+    "company": "Undisclosed (LinkedIn post)",
+    "title": "Backend Python Developer",
+    "url": "https://www.linkedin.com/",
+    "headline": "Backend Python Developer - FastAPI, REST APIs & Async Services",
+    "score": 100,
+    "status": "PASS (1 Page)",
+    "chars": 6607,
+    "folder": "JOB-034_Backend_Python_Developer",
+    "clearance": 32.439697265625
   }
 ]
