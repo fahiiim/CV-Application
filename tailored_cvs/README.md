@@ -1,6 +1,6 @@
 # Master Portfolio of Individually Tailored FAANG-Quality LaTeX CVs (Senior Recruiter Review)
 
-This repository contains **32 individually tailored, recruiter-ready, one-page LaTeX CVs** engineered for the shortlisted positions in `European_Remote_AI_Jobs_Tracker.xlsx`.
+This repository contains **33 individually tailored, recruiter-ready, one-page LaTeX CVs** engineered for the shortlisted positions in `European_Remote_AI_Jobs_Tracker.xlsx`.
 
 Every resume has been rigorously scrutinized and optimized from the perspective of a **Senior Technical Recruiter and Hiring Manager at Google, Meta, Amazon, and Microsoft**, with zero tolerance for recruiter red flags, ambiguous phrasing, or wasted page space.
 
@@ -66,6 +66,7 @@ Every resume has been rigorously scrutinized and optimized from the perspective 
 | **JOB-030** | **RemoteIntegrity** | AI Engineer (U.S. EST) | Production LLMs, RAG Pipelines, FastAPI & AWS Cloud | **100/100** | PASS (93.1% Fill) | [`resume.tex`](JOB-030_RemoteIntegrity/resume.tex) $\vert$ [`resume.pdf`](JOB-030_RemoteIntegrity/resume.pdf) $\vert$ [`evaluation.md`](JOB-030_RemoteIntegrity/evaluation.md) |
 | **JOB-031** | **AI Engineering (Master)** | AI Engineer | LLMs, Agentic Workflows, RAG & AI Microservices | **100/100** | PASS (93.1% Fill) | [`resume.tex`](JOB-031_AI_Engineer_Master/resume.tex) $\vert$ [`resume.pdf`](JOB-031_AI_Engineer_Master/resume.pdf) $\vert$ [`evaluation.md`](JOB-031_AI_Engineer_Master/evaluation.md) |
 | **JOB-032** | **Machine Learning Engineering (Master)** | Machine Learning Engineer | Predictive ML, Deep Learning, Optimization & MLOps | **100/100** | PASS (94.6% Fill) | [`resume.tex`](JOB-032_ML_Engineer_Master/resume.tex) $\vert$ [`resume.pdf`](JOB-032_ML_Engineer_Master/resume.pdf) $\vert$ [`evaluation.md`](JOB-032_ML_Engineer_Master/evaluation.md) |
+| **JOB-033** | **Neufast** | **AI Engineer** | NLP, LLM Applications, Conversational AI & Cloud AI | **94/100** | PASS (1 Page, 94.6% Fill) | [`resume.tex`](JOB-033_Neufast/resume.tex) $\vert$ [`resume.pdf`](JOB-033_Neufast/resume.pdf) $\vert$ [`evaluation.md`](JOB-033_Neufast/evaluation.md) $\vert$ [`application_email.md`](JOB-033_Neufast/application_email.md) |
 
 ---
 

@@ -343,5 +343,17 @@
     "score": 100,
     "chars": 7237,
     "clearance": 45.72760009765625
+  },
+  {
+    "id": "JOB-033",
+    "company": "Neufast",
+    "title": "AI Engineer",
+    "url": "https://iformatbranding.com/",
+    "headline": "AI Engineer - NLP, LLM Applications, Model Evaluation & Cloud Deployment",
+    "score": 94,
+    "status": "PASS (1 Page)",
+    "chars": 6488,
+    "folder": "JOB-033_Neufast",
+    "clearance": 45.23468017578125
   }
 ]

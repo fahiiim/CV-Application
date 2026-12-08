@@ -105,7 +105,13 @@
         {
           "text": "Instructs students and engineers in machine learning fundamentals, PyTorch/TensorFlow, data cleaning, SQL pipelines, model evaluation, and REST API deployment.",
           "xyz": "Trains cohorts of aspiring ML engineers in end-to-end model development, feature engineering, evaluation metrics, and production deployment workflows.",
-          "categories": ["teaching", "ml", "pytorch", "tensorflow", "mentorship"]
+          "categories": [
+            "teaching",
+            "ml",
+            "pytorch",
+            "tensorflow",
+            "mentorship"
+          ]
         }
       ]
     },
@@ -139,7 +145,13 @@
         {
           "text": "Delivered end-to-end ML models, predictive analytics, SQL data pipelines, and Python API deployments for international clients.",
           "xyz": "Designed and deployed client machine learning, NLP, and backend API solutions across 2.5 years of freelance engineering prior to full-time industry leadership.",
-          "categories": ["freelance", "ml", "python", "sql", "apis"]
+          "categories": [
+            "freelance",
+            "ml",
+            "python",
+            "sql",
+            "apis"
+          ]
         }
       ]
     }
@@ -461,6 +473,19 @@
         "telephony",
         "automation"
       ]
+    }
+  ],
+  "supplemental_projects": [
+    {
+      "name": "iFormat Branding AI Job Assistant",
+      "role": "AI Engineer (user-confirmed)",
+      "dates": "Not provided",
+      "urls": {
+        "live": "https://iformatbranding.com/"
+      },
+      "verified_product_context": "Public site describes an AI CV and resume builder, AI cover letter generator, and AI outreach email generator.",
+      "source": "User-provided role; public website product descriptions",
+      "notes": "No dates, implementation details, model/provider choices, metrics, or individual deliverables provided. Do not infer."
     }
   ]
 }
