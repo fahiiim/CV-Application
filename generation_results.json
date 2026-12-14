@@ -367,5 +367,17 @@
     "chars": 6607,
     "folder": "JOB-034_Backend_Python_Developer",
     "clearance": 32.439697265625
+  },
+  {
+    "id": "JOB-035",
+    "company": "Cervana AI",
+    "title": "AI Engineer",
+    "url": "https://www.linkedin.com/company/cervana-ai/",
+    "headline": "AI Engineer - Model Optimization, Python & Production Systems",
+    "score": 95,
+    "status": "PASS (1 Page)",
+    "chars": 6500,
+    "folder": "JOB-035_Cervana_AI",
+    "clearance": 32.230712890625
   }
 ]

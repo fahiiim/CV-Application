@@ -1,0 +1,131 @@
+\documentclass[9.5pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[a4paper,left=0.45in,right=0.45in,top=0.23in,bottom=0.23in]{geometry}
+\usepackage{hyperref}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{xcolor}
+
+\pagestyle{empty}
+\urlstyle{same}
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    urlcolor=blue!70!black
+}
+
+\titleformat{\section}
+  {\large\bfseries\uppercase}
+  {}{0em}
+  {}[\titlerule]
+
+\titlespacing*{\section}
+  {0pt}{1.8pt}{1.0pt}
+
+\setlist[itemize]{
+  noitemsep,
+  topsep=0.4pt,
+  partopsep=0pt,
+  parsep=0.15pt,
+  leftmargin=10pt
+}
+
+\begin{document}
+
+{\centering
+    {\Large \textbf{MD. FAHIM SARKER MRIDUL}}\\[1pt]
+    \textbf{AI Engineer - Model Optimization, Python \& Production Systems}\\[1pt]
+    Dhaka, Bangladesh \;$\vert$\; \href{mailto:fahimsarker0805@gmail.com}{fahimsarker0805@gmail.com} \;$\vert$\; +880 1400-530058\\[1pt]
+    \href{https://fahimsarker.netlify.app}{fahimsarker.netlify.app} \;$\vert$\; \href{https://github.com/fahiiim}{github.com/fahiiim} \;$\vert$\; \href{https://linkedin.com/in/fahim153}{linkedin.com/in/fahim153}\par
+}
+
+\vspace{-4.5pt}
+\section*{Professional Summary}
+Builder-focused AI Engineer with 3+ years of hands-on experience across independent model development, client projects, and production AI systems. Trained a \textbf{94M-parameter Transformer from scratch} and optimized CPU inference to \textbf{9.97ms} with 3.8x speedup and about 70\% lower RAM use. Also helped ship \textbf{20+ production systems} and cut deployment time by \textbf{40\%} through Docker, AWS, and CI/CD improvements.
+
+\section*{Technical Skills}
+\noindent
+\textbf{AI \& Model Optimization:} Python, PyTorch, TensorFlow, Transformers, ONNX Runtime, graph fusion, INT8 quantization, model evaluation\\
+\textbf{Production AI:} LLM applications, RAG, LangChain, FAISS, conversational AI, AI agents, OCR, structured-output validation\\
+\textbf{Cloud \& Delivery:} AWS (ECS, SQS, S3, Bedrock, Textract), Docker, FastAPI, PostgreSQL, SQL, CI/CD, Weights \& Biases, Git
+
+\section*{Professional Experience}
+\noindent
+\textbf{bdCalling Academy} \hfill Dhaka, Bangladesh\\
+\textit{Machine Learning Instructor (Part-Time)} \hfill Nov 2026 - Present
+\begin{itemize}
+    \item Teach practical ML workflows covering Python, PyTorch/TensorFlow, model evaluation, SQL pipelines, and FastAPI/Docker deployment.
+\end{itemize}
+\vspace{0.5pt}
+\noindent
+\textbf{SparkTech Agency} \hfill Dhaka, Bangladesh\\
+\textit{Mid-Level Software \& AI Systems Engineer} \hfill Sept 2025 - Present
+\begin{itemize}
+    \item Led a 4-engineer team delivering \textbf{20+ production AI, web, and backend systems}, taking solutions from design through client deployment.
+    \item Improved deployment speed by \textbf{40\%} by standardizing multi-stage Docker builds, AWS environments, and CI/CD workflows.
+    \item Built automated evaluation and regression checks for RAG services using curated datasets, retrieval metrics, Pydantic validation, and deterministic fallbacks.
+\end{itemize}
+\vspace{0.5pt}
+\noindent
+\textbf{GUB Mars Rover Team} \hfill Dhaka, Bangladesh\\
+\textit{Software Engineer - Python Telemetry Systems} \hfill May 2024 - Aug 2025
+\begin{itemize}
+    \item Built Python telemetry and POSIX socket services for real-time rover control; the team placed \textbf{6th worldwide and 1st in Asia} at the Anatolian Rover Challenge.
+\end{itemize}
+\vspace{0.5pt}
+\noindent
+\textbf{Freelance AI \& Software Engineer} \hfill Dhaka / Remote\\
+\textit{Python ML \& NLP Developer} \hfill Jan 2023 - Jun 2025
+\begin{itemize}
+    \item Built client machine-learning and NLP solutions, SQL data pipelines, and Python APIs across 2.5 years of freelance engineering.
+\end{itemize}
+
+\section*{Live Projects}
+\noindent
+\textbf{GoCustify - AI Voice \& Workflow Platform} \hfill \href{https://gocustify.com}{gocustify.com}
+\begin{itemize}
+    \item Engineered FastAPI and Telnyx voice workflows for AI receptionists, live call handling, and SmartFlow actions that turn natural speech into business tasks.
+    \item Optimized conversational call flow with 8 kHz G.711 audio streaming, early DTMF barge-in, and sentence-level speech output.
+\end{itemize}
+\vspace{0.5pt}
+\noindent
+\textbf{RightRoute - Patent-Pending Document AI} \hfill \href{https://getrightroute.app}{getrightroute.app}
+\begin{itemize}
+    \item Built a Python document-processing pipeline with AWS Textract and custom NLP parsing, reaching \textbf{99\% extraction accuracy} on live commercial workloads.
+\end{itemize}
+\vspace{0.5pt}
+\noindent
+\textbf{Casezys - Legal RAG Assistant} \hfill \href{https://casezys.com}{casezys.com}
+\begin{itemize}
+    \item Built a LangChain and FAISS retrieval service with structured statutory-document chunking and span-grounded citation verification.
+    \item Kept answers traceable to source passages, reaching 100\% answer relevance on the verified legal corpus.
+\end{itemize}
+
+\section*{Open Source Contributions}
+\noindent
+\textbf{TypoFormer - Transformer Model Built from Scratch} \hfill \href{https://huggingface.co/fahiiim/TypoFormer}{huggingface.co} $\vert$ \href{https://github.com/fahiiim/TyPoTaKer}{github.com}
+\begin{itemize}
+    \item Trained a \textbf{94M-parameter PyTorch Transformer}; ONNX graph fusion and INT8 quantization achieved \textbf{9.97ms CPU inference}, 3.8x speedup, and about 70\% lower RAM use than FP32. Public model: \href{https://huggingface.co/fahiiim/TypoFormer}{fahimsarker/TypoFormer}.
+\end{itemize}
+\vspace{0.5pt}
+\noindent
+\textbf{NeuroGebra - Symbolic-Neural Python Framework} \hfill \href{https://pypi.org/project/neurogebra/}{pypi.org} $\vert$ \href{https://neurogebra.readthedocs.io}{neurogebra.readthedocs.io}
+\begin{itemize}
+    \item Published a computational-graph framework connecting symbolic mathematics with PyTorch and TensorFlow, adopted by \textbf{9,000+ researchers, students, and engineers}.
+\end{itemize}
+
+\section*{Education}
+\noindent
+\textbf{Green University of Bangladesh} \hfill Dhaka, Bangladesh\\
+\textit{B.Sc. in Computer Science \& Engineering, Major in AI \& Machine Learning} \hfill Graduated Jan 2026
+
+\section*{Certifications \& Awards}
+\begin{itemize}
+    \item \textbf{AWS Certified AI Practitioner} - Amazon Web Services (AWS) $\vert$ \textbf{HackerRank Certified Software Engineer}
+    \item \textbf{Awards:} 1st Runner-Up, Comilla University Data Science Hackathon; Best Innovation Award, IDP-1 Project Showcase
+\end{itemize}
+
+\end{document}
