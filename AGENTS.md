@@ -46,7 +46,7 @@ When the user pastes a job post (with optional special instructions), follow the
    - 9.97ms / 3.8x / ~70% RAM belong to TypoFormer.
    - 40% faster deployments belongs to SparkTech.
    - Never invent latencies, percentages or counts.
-3. **No absolute or unverifiable claims.** Never use "100% accuracy/relevance/grounding", "zero hallucination", or "adopted by N users/researchers". Describe the mechanism instead, e.g. "span-level citation verification so every answer cites its source". NeuroGebra = **15k+ PyPI downloads** (pepy.tech).
+3. **No absolute or unverifiable claims.** Never use "100% accuracy/relevance/grounding", "zero hallucination", or "adopted by N users/researchers". Describe the mechanism instead, e.g. "span-level citation verification so every answer cites its source". NeuroGebra = **15k+ PyPI downloads** (pepy.tech); it is an **ML framework** (symbolic-neural), never a "Python framework".
 4. **No domain relabeling.** Never relabel a project's domain to mirror a JD: RatedDocs review fraud is not "fintech fraud", and the medical-imaging thesis is not "industrial inspection". State the real domain and let the transferable skill speak.
 5. **Honest seniority.**
    - Earliest paid work: Jan 2023 (freelance).
@@ -57,6 +57,7 @@ When the user pastes a job post (with optional special instructions), follow the
 6. **Always show Freelance (Jan 2023 - Jun 2025).** Without it the page shows about 15 months of experience and fails "2+ / 3+ years" screens.
 7. **Retired project:** do not feature `Neutron`, and do not move its details (BM25, libSQL, Bloom filters, crawler frontier) onto other projects.
 8. **Zero recruiter red flags:** never use "anti-bot evasion", "stealth" or "fingerprint bypass".
+9. **Show backend ownership on the live projects.** Fahim was the AI *and* backend developer on GoCustify, Casezys, RightRoute, RatedDocs and Ta Pass (`fahim_role` in the database). For backend or full AI-engineer roles, head the section `Live Projects (AI & Backend Developer)` and give projects explicit backend bullets. Never create mixed sections such as "Open Source & Backend Systems".
 
 ---
 
@@ -83,7 +84,7 @@ Recruiters read the top third most. Tailor it hardest.
 1. **Header:**
    - Name.
    - A one-line headline using the JD's role title and its top 2-3 keywords.
-   - `Dhaka, Bangladesh (GMT+6) - Remote or Relocation | email | phone`.
+   - `Dhaka, Bangladesh - Open to Remote or Onsite | email | phone`. Fahim takes both remote and onsite work: state the mode(s) the job offers, and add relocation (see `candidate.relocation_pref`) only for jobs abroad.
    - Links.
 2. **Summary (3-4 lines):**
    - role + "since 2023";
@@ -119,6 +120,10 @@ Recruiters read the top third most. Tailor it hardest.
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
 \usepackage{lmodern}
+% ATS: disable fi/fl ligatures so the PDF text reads "workflows", not a single ligature glyph
+\usepackage{iftex}
+\ifPDFTeX\input{glyphtounicode}\pdfgentounicode=1\fi
+\ifXeTeX\usepackage{fontspec}\setmainfont{lmroman10-regular.otf}[BoldFont=lmroman10-bold.otf, ItalicFont=lmroman10-italic.otf, BoldItalicFont=lmroman10-bolditalic.otf, Ligatures=NoCommon]\fi
 \usepackage[a4paper,left=0.45in,right=0.45in,top=0.23in,bottom=0.23in]{geometry}
 \usepackage{hyperref}
 \usepackage{enumitem}
@@ -161,6 +166,13 @@ Source: <URL> (saved <date>)
 3. **Write `resume.tex`.**
    - Start from JOB-031 or JOB-032.
    - Use Google XYZ bullets (accomplished X, measured by Y, by doing Z) with JD keywords first, using real evidence only.
+   - **Write like a person, not a model** (Fahim's rule, 19 Dec 2026). Recruiters discount text that reads as AI-written:
+     - Vary the opening verbs (Developed, Designed, Wrote, Set up, Implemented, Created, Lead, Teach); never start most bullets with "Built".
+     - Do not force every bullet into the same "X, so that Y" shape or a colon template ("Built the AI layer: ...").
+     - Avoid "leveraged", "spearheaded", "robust", "seamless", "cutting-edge", "end-to-end" stacked with "scalable, production-ready".
+     - Use plain, concrete wording ("TTS sent sentence by sentence so callers hear a reply sooner"). The summary may use "I".
+     - Keep the keywords anyway: the JD's exact terms must still appear as plain text (ATS), just inside natural sentences.
+     - Before finishing, run `pdftotext resume.pdf -` and read it once as a recruiter would.
 4. **Compile and verify:**
    ```bash
    python tools/verify_cv.py tailored_cvs/JOB-XXX_Company
