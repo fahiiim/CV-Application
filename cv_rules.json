@@ -1,0 +1,44 @@
+{
+  "_about": "Rules enforced by tools/verify_cv.py. Patterns are case-insensitive regexes checked against the text a recruiter sees (PDF text). Edit here, not in the script.",
+  "page": {
+    "max_pages": 1,
+    "clearance_min_pt": 17.0,
+    "clearance_max_pt": 60.0,
+    "clearance_sweet_spot_pt": [
+      25.0,
+      45.0
+    ]
+  },
+  "banned_phrases": {
+    "absolute 100% claim": "\\b100\\s?%",
+    "hallucination absolute": "zero hallucination|hallucination-free|eliminat\\w* hallucination",
+    "downloads presented as users": "(adopted|used) by \\d[\\d,]*k?\\+?\\s*(researchers|engineers|users|developers|students)",
+    "compliance red flag": "\\bstealth\\b|\\bevasion\\b|fingerprint|anti-bot",
+    "retired project": "\\bNeutron\\b",
+    "Mid-Level as bare title without promotion context": "^(?!.*promoted).*Mid-Level (Software|AI Systems)"
+  },
+  "warn_phrases": {
+    "fluff": "deep expertise|expert in|world-class|cutting-edge|passionate",
+    "senior headline (role held is Mid-Level)": "\\bSenior\\b"
+  },
+  "max_years_claim": 3,
+  "years_note": "Earliest paid work is Jan 2023 (freelance). Any 'N+ years' claim above max_years_claim fails. Update this each January.",
+  "unverified_tool_regex_overrides": {
+    "A/B testing": "\\bA/B\\b",
+    "drift monitoring": "\\bdrift\\b",
+    "NDCG / MRR": "\\b(NDCG|MRR)\\b",
+    "Gemini API": "\\bGemini\\b",
+    "Anthropic API": "\\bAnthropic\\b|\\bClaude\\b",
+    "AWS Lambda": "\\bLambda\\b",
+    "AWS EC2": "\\bEC2\\b",
+    "fine-tuning": "\\bfine-?tun",
+    "Scikit-learn": "scikit-?learn|\\bsklearn\\b",
+    "Node.js": "\\bNode\\.?js\\b",
+    "ROS 2": "\\bROS\\s?2\\b"
+  },
+  "required_sections_hint": [
+    "Professional Experience",
+    "Education"
+  ],
+  "freelance_required": true
+}
