@@ -2,6 +2,10 @@
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
 \usepackage{lmodern}
+% ATS: disable fi/fl ligatures so the PDF text reads "workflows", not a single ligature glyph
+\usepackage{iftex}
+\ifPDFTeX\input{glyphtounicode}\pdfgentounicode=1\fi
+\ifXeTeX\usepackage{fontspec}\setmainfont{lmroman10-regular.otf}[BoldFont=lmroman10-bold.otf, ItalicFont=lmroman10-italic.otf, BoldItalicFont=lmroman10-bolditalic.otf, Ligatures=NoCommon]\fi
 \usepackage[a4paper,left=0.45in,right=0.45in,top=0.23in,bottom=0.23in]{geometry}
 \usepackage{hyperref}
 \usepackage{enumitem}
@@ -38,7 +42,7 @@
 {\centering
     {\Large \textbf{MD. FAHIM SARKER MRIDUL}}\\[1pt]
     \textbf{Machine Learning Engineer - Deep Learning, Model Optimization \& Applied ML $\vert$ PyTorch, ONNX}\\[1pt]
-    Dhaka, Bangladesh (GMT+6) - Remote or Relocation \;$\vert$\; \href{mailto:fahimsarker0805@gmail.com}{fahimsarker0805@gmail.com} \;$\vert$\; +880 1400-530058\\[1pt]
+    Dhaka, Bangladesh (GMT+6) - Open to Remote or Onsite \;$\vert$\; \href{mailto:fahimsarker0805@gmail.com}{fahimsarker0805@gmail.com} \;$\vert$\; +880 1400-530058\\[1pt]
     \href{https://fahimsarker.netlify.app}{fahimsarker.netlify.app} \;$\vert$\; \href{https://github.com/fahiiim}{github.com/fahiiim} \;$\vert$\; \href{https://linkedin.com/in/fahim153}{linkedin.com/in/fahim153}\par
 }
 
@@ -86,7 +90,7 @@ Machine Learning Engineer who trains, optimizes and ships models: a \textbf{94M-
 \end{itemize}
 \vspace{0.5pt}
 \noindent
-\textbf{NeuroGebra - Symbolic-Neural Python Framework} \hfill \href{https://pypi.org/project/neurogebra/}{pypi.org} $\vert$ \href{https://neurogebra.readthedocs.io}{neurogebra.readthedocs.io}
+\textbf{NeuroGebra - Symbolic-Neural ML Framework} \hfill \href{https://pypi.org/project/neurogebra/}{pypi.org} $\vert$ \href{https://neurogebra.readthedocs.io}{neurogebra.readthedocs.io}
 \begin{itemize}
     \item Designed and published a framework that compiles and visualizes math and execution graphs alongside PyTorch and TensorFlow, reaching \textbf{15k+ PyPI downloads} across 23 releases since Feb 2026.
 \end{itemize}
