@@ -13,7 +13,7 @@
 | Impact | 15 | 10 | 9.97ms / 3.8x / ~70% RAM, 99% extraction accuracy, 40% faster deploys, 15k+ downloads. **Missing:** any model-quality metric (precision/recall, F1, AUC, NDCG). This is the biggest gap for an ML CV. |
 | ATS | 10 | 9 | Standard headings; ML keywords in headline, summary and skills. |
 | Readability | 10 | 9 | The summary leads with the three strongest ML proofs. Open Source & Research is placed above Live Projects because TypoFormer is the best ML evidence. |
-| LaTeX design | 5 | 5 | 1 page, 43.4pt clearance (94.8% fill), headers on one line. |
+| LaTeX design | 5 | 5 | 1 page, 43.3pt clearance (94.9% fill), headers on one line. |
 
 ## 2. Changes from the previous version
 
@@ -32,8 +32,9 @@
 
 ## 4. Verification
 
-- [x] 1 page, A4; clearance 43.4pt
+- [x] 1 page, A4; clearance 43.3pt
 - [x] All 5 project headers on one line
 - [x] No long dashes or banned claims; no github.com links in Live Projects
 - [x] All 13 `&` in the source appear in the PDF text
 - [x] Tectonic 0.17.0; PNG at 300 DPI
+- [x] No ligature glyphs in the PDF text (ATS-safe; 19 Dec 2026 template fix)
