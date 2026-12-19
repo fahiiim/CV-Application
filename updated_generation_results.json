@@ -275,8 +275,8 @@
     "title": "AI Engineer - LLM Systems, Agentic Workflows & RAG",
     "url": "https://fahimsarker.netlify.app",
     "score": 83,
-    "chars": 7166,
-    "clearance": 42.9
+    "chars": 7523,
+    "clearance": 42.3
   },
   {
     "id": "JOB-032",
@@ -284,8 +284,8 @@
     "title": "Machine Learning Engineer - Predictive ML, Deep Learning & MLOps",
     "url": "https://fahimsarker.netlify.app",
     "score": 79,
-    "chars": 7064,
-    "clearance": 43.4
+    "chars": 7421,
+    "clearance": 43.3
   },
   {
     "id": "JOB-033",
@@ -322,5 +322,17 @@
     "chars": 6500,
     "folder": "JOB-035_Cervana_AI",
     "clearance": 32.230712890625
+  },
+  {
+    "id": "JOB-036",
+    "company": "Techjays",
+    "title": "Senior AI Engineer",
+    "url": "https://lnkd.in/drEHFy4x",
+    "headline": "AI Engineer | LLM Applications, RAG Pipelines, Agentic Workflows | Python, FastAPI, AWS",
+    "score": 85,
+    "status": "PASS (1 Page)",
+    "chars": 8234,
+    "folder": "JOB-036_Techjays",
+    "clearance": 40.5
   }
 ]
