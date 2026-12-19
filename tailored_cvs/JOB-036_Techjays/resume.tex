@@ -1,0 +1,145 @@
+\documentclass[9.5pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+% ATS: disable fi/fl ligatures so the PDF text reads "workflows", not a single ligature glyph
+\usepackage{iftex}
+\ifPDFTeX\input{glyphtounicode}\pdfgentounicode=1\fi
+\ifXeTeX\usepackage{fontspec}\setmainfont{lmroman10-regular.otf}[BoldFont=lmroman10-bold.otf, ItalicFont=lmroman10-italic.otf, BoldItalicFont=lmroman10-bolditalic.otf, Ligatures=NoCommon]\fi
+\usepackage[a4paper,left=0.45in,right=0.45in,top=0.23in,bottom=0.23in]{geometry}
+\usepackage{hyperref}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{xcolor}
+
+\pagestyle{empty}
+\urlstyle{same}
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    urlcolor=blue!70!black
+}
+
+\titleformat{\section}
+  {\large\bfseries\uppercase}
+  {}{0em}
+  {}[\titlerule]
+
+\titlespacing*{\section}
+  {0pt}{1.8pt}{1.0pt}
+
+\setlist[itemize]{
+  noitemsep,
+  topsep=0.4pt,
+  partopsep=0pt,
+  parsep=0.15pt,
+  leftmargin=10pt
+}
+
+\begin{document}
+
+{\centering
+    {\Large \textbf{MD. FAHIM SARKER MRIDUL}}\\[1pt]
+    \textbf{AI Engineer $\vert$ LLM Applications, RAG Pipelines, Agentic Workflows $\vert$ Python, FastAPI, AWS}\\[1pt]
+    Dhaka, Bangladesh - Open to Remote or Onsite \;$\vert$\; \href{mailto:fahimsarker0805@gmail.com}{fahimsarker0805@gmail.com} \;$\vert$\; +880 1400-530058\\[1pt]
+    \href{https://fahimsarker.netlify.app}{fahimsarker.netlify.app} \;$\vert$\; \href{https://github.com/fahiiim}{github.com/fahiiim} \;$\vert$\; \href{https://linkedin.com/in/fahim153}{linkedin.com/in/fahim153}\par
+}
+
+\vspace{-4.5pt}
+\section*{Professional Summary}
+AI Engineer working on LLM applications, RAG pipelines and agentic workflows since 2023, on Python/FastAPI backends. At SparkTech Agency I lead a team of 3-4 engineers that has shipped \textbf{20+ production AI systems} for U.S. and European clients, and I was promoted to Mid-Level in 10 months. Before that: 2.5 years of freelance ML and backend work.
+
+\section*{Technical Skills}
+\noindent
+\textbf{LLMs \& RAG:} OpenAI API, Bedrock, LangChain, FAISS vector search, agentic workflows, RAG evaluation, Pydantic\\
+\textbf{Backend:} Python (asyncio), FastAPI, Flask, REST APIs, WebSockets, Redis, SQS queues, data structures \& algorithms\\
+\textbf{Cloud \& DevOps:} AWS (ECS, S3, Textract, Bedrock), Docker, GitHub Actions CI/CD, Linux, Bash\\
+\textbf{Data \& ML:} PostgreSQL, SQL, ETL pipelines, PyTorch, TensorFlow, Hugging Face, ONNX Runtime, INT8 quantization\\
+\textbf{Testing \& MLOps:} Pytest (unit/integration), CI regression tests for LLM output, Weights \& Biases, SQLAlchemy\\
+\textbf{Voice \& Frontend:} Telnyx SIP/VoIP, WebSocket audio streaming, IVR/DTMF, speech-to-text, React, TypeScript
+
+\section*{Professional Experience}
+\noindent
+\textbf{SparkTech Agency} \hfill Dhaka, Bangladesh\\
+\textit{Mid-Level AI Engineer (promoted from Junior AI Engineer, Jul 2026)} \hfill Sept 2025 - Present
+\begin{itemize}
+    \item Lead a team of 3-4 engineers that has shipped \textbf{20+ production AI systems} for U.S. and European clients, including LLM apps, RAG search, OCR, NLP and computer vision, from first prototype to deployment.
+    \item Set up regression tests for LLM and RAG output in CI: curated test sets, retrieval precision/recall thresholds, \textbf{Pydantic} schema checks and fallbacks. A drop in answer quality now fails the build instead of reaching clients.
+    \item Cut deployment time by \textbf{40\%} after standardizing multi-stage Docker builds and GitHub Actions pipelines on AWS.
+\end{itemize}
+\vspace{0.5pt}
+\noindent
+\textbf{bdCalling Academy} \hfill Dhaka, Bangladesh\\
+\textit{Machine Learning Instructor (Part-Time)} \hfill Nov 2026 - Present
+\begin{itemize}
+    \item Teach ML cohorts: supervised/unsupervised learning, PyTorch, SQL, evaluation, FastAPI/Docker deployment.
+\end{itemize}
+\vspace{0.5pt}
+\noindent
+\textbf{Freelance AI \& Software Engineer} \hfill Dhaka / Remote\\
+\textit{Machine Learning \& Backend Developer} \hfill Jan 2023 - Jun 2025
+\begin{itemize}
+    \item Built classification and forecasting models, SQL ETL pipelines and FastAPI/Flask REST APIs for clients abroad.
+\end{itemize}
+
+\section*{Live Projects (AI \& Backend Developer)}
+\noindent
+\textbf{Casezys - Legal RAG Search Engine} \hfill \href{https://casezys.com}{casezys.com}
+\begin{itemize}
+    \item Developed a legal research assistant over U.S. federal and Michigan statutes: article-level chunking, FAISS vector search and LangChain behind a FastAPI backend, with span-level citation checks on every answer.
+\end{itemize}
+\vspace{0.5pt}
+\noindent
+\textbf{GoCustify - AI Voice Agent \& Voice-to-Workflow CRM} \hfill \href{https://gocustify.com}{gocustify.com}
+\begin{itemize}
+    \item Designed SmartFlow, an agentic workflow that turns what a caller says into CRM actions such as invoices, bookings, e-signature requests and pipeline updates (async FastAPI, PostgreSQL).
+    \item Wrote the call handling for the voice agent: \textbf{Telnyx SIP/VoIP} bridged over two WebSockets, 8 kHz G.711 $\mu$-law audio, early DTMF barge-in, and TTS sent sentence by sentence so callers hear a reply sooner.
+    \item Also built the CRM backend: role-based REST APIs, PostgreSQL migrations, Stripe and calendar webhooks.
+\end{itemize}
+\vspace{0.5pt}
+\noindent
+\textbf{RatedDocs - AI Healthcare Marketplace \& Verification SaaS} \hfill \href{https://rateddocs.com}{rateddocs.com}
+\begin{itemize}
+    \item Developed fake-review detection and a recommender matching patients to clinics by procedure, budget and location.
+    \item Implemented the 6-step credential and document verification pipeline as async FastAPI services with Redis, PostgreSQL and background queues; API latency stays under \textbf{120ms}.
+\end{itemize}
+\vspace{0.5pt}
+\noindent
+\textbf{RightRoute - Permit Document Extraction (Patent-Pending)} \hfill \href{https://getrightroute.app}{getrightroute.app}
+\begin{itemize}
+    \item Created the engine that reads U.S. permit documents with \textbf{AWS Textract}, custom OCR parsing and validation, and outputs structured route data; it runs on async SQS/ECS/S3 workers with \textbf{99\% extraction accuracy} on live permits.
+\end{itemize}
+\vspace{0.5pt}
+\noindent
+\textbf{Ta Pass - AI Backend for a Swedish Citizenship Test App} \hfill \href{https://apps.apple.com/us/app/ta-pass-swedish-citizenship/id6799644651}{apps.apple.com}
+\begin{itemize}
+    \item Built the AI backend of an App Store test-prep app and its FastAPI unit/integration tests (Pytest) in CI/CD.
+\end{itemize}
+
+\section*{Open Source Contributions}
+\noindent
+\textbf{TypoFormer - Transformer Trained from Scratch} \hfill \href{https://huggingface.co/fahiiim/TypoFormer}{huggingface.co} $\vert$ \href{https://github.com/fahiiim/TyPoTaKer}{github.com}
+\begin{itemize}
+    \item Trained a \textbf{94M-parameter} Transformer for grammar correction and autocomplete in PyTorch; ONNX Runtime and INT8 quantization brought CPU inference down to \textbf{9.97ms} (3.8$\times$ faster).
+\end{itemize}
+\vspace{0.5pt}
+\noindent
+\textbf{NeuroGebra - Symbolic-Neural ML Framework} \hfill \href{https://pypi.org/project/neurogebra/}{pypi.org} $\vert$ \href{https://neurogebra.readthedocs.io}{neurogebra.readthedocs.io}
+\begin{itemize}
+    \item Designed and published an open-source ML framework that compiles and visualizes math and execution graphs alongside PyTorch, TensorFlow and JAX, with docs on Read the Docs; \textbf{15k+ PyPI downloads} over 23 releases.
+\end{itemize}
+
+\section*{Education}
+\noindent
+\textbf{Green University of Bangladesh} \hfill Dhaka, Bangladesh\\
+\textit{Bachelor of Science in Computer Science \& Engineering (Major: AI \& ML)} \hfill Feb 2022 - Jan 2026
+
+\section*{Certifications \& Awards}
+\begin{itemize}
+    \item \textbf{AWS Certified AI Practitioner} $\vert$ \textbf{HackerRank Certified Software Engineer} (\href{https://www.hackerrank.com/certificates/23731ba77521}{ID 23731ba77521})
+    \item \textbf{6th Worldwide, 1st in Asia}, Anatolian Rover Challenge 2026 - GUB Mars Rover (Linux C/C++ \& Python telemetry)
+    \item 1st Runner-Up, Comilla Univ.\ Data Science Hackathon (2024) $\vert$ Best Innovation Award (2025) $\vert$ 2$\times$ Hackathon Finalist
+\end{itemize}
+
+\end{document}
