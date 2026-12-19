@@ -2,7 +2,7 @@
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
 \usepackage{lmodern}
-\usepackage[a4paper,left=0.45in,right=0.45in,top=0.22in,bottom=0.22in]{geometry}
+\usepackage[a4paper,left=0.45in,right=0.45in,top=0.23in,bottom=0.23in]{geometry}
 \usepackage{hyperref}
 \usepackage{enumitem}
 \usepackage{titlesec}
@@ -23,13 +23,13 @@
   {}[\titlerule]
 
 \titlespacing*{\section}
-  {0pt}{1.6pt}{0.9pt}
+  {0pt}{1.8pt}{1.0pt}
 
 \setlist[itemize]{
   noitemsep,
-  topsep=0.35pt,
+  topsep=0.4pt,
   partopsep=0pt,
-  parsep=0.12pt,
+  parsep=0.15pt,
   leftmargin=10pt
 }
 
@@ -37,85 +37,79 @@
 
 {\centering
     {\Large \textbf{MD. FAHIM SARKER MRIDUL}}\\[1pt]
-    \textbf{Machine Learning Engineer - Predictive ML, Deep Learning, Model Optimization \& MLOps}\\[1pt]
-    Dhaka, Bangladesh \;$\vert$\; \href{mailto:fahimsarker0805@gmail.com}{fahimsarker0805@gmail.com} \;$\vert$\; +880 1400-530058\\[1pt]
+    \textbf{Machine Learning Engineer - Deep Learning, Model Optimization \& Applied ML $\vert$ PyTorch, ONNX}\\[1pt]
+    Dhaka, Bangladesh (GMT+6) - Remote or Relocation \;$\vert$\; \href{mailto:fahimsarker0805@gmail.com}{fahimsarker0805@gmail.com} \;$\vert$\; +880 1400-530058\\[1pt]
     \href{https://fahimsarker.netlify.app}{fahimsarker.netlify.app} \;$\vert$\; \href{https://github.com/fahiiim}{github.com/fahiiim} \;$\vert$\; \href{https://linkedin.com/in/fahim153}{linkedin.com/in/fahim153}\par
 }
 
 \vspace{-4.5pt}
 \section*{Professional Summary}
-Machine Learning Engineer with \textbf{3+ years of combined industry and freelance experience} owning the full ML lifecycle: problem framing, SQL feature pipelines, classical and deep learning model training (PyTorch, TensorFlow, Scikit-learn), inference optimization, and production MLOps. Directed delivery of \textbf{20+ production ML/AI systems} at SparkTech Agency and serves as Machine Learning Instructor at bdCalling Academy. Proven impact in fraud detection, recommendation systems, time-series forecasting, Vision Transformers, and ONNX INT8 quantization (9.97ms CPU serving).
+Machine Learning Engineer who trains, optimizes and ships models: a \textbf{94M-parameter Transformer} built from scratch and served at \textbf{9.97ms} on CPU, fraud detection and recommendation models in a live healthcare marketplace, and \textbf{99\%}-accurate document extraction in production. Lead a 3-4 engineer team at SparkTech Agency (\textbf{20+ production AI systems}, promoted within 10 months) and teach ML at bdCalling Academy; client ML work since 2023.
 
 \section*{Technical Skills}
 \noindent
-\textbf{ML \& Deep Learning:} Python, PyTorch, TensorFlow, Scikit-Learn, NumPy, Pandas, Regression, Classification, Time-Series Forecasting, Fraud Detection, Recommendation Systems, Swin Transformer, OpenCV\\
-\textbf{Optimization \& Numerical Rigor:} ONNX Runtime, Dynamic INT8 Quantization, Graph Fusion, Feature Engineering, Regularization, Cross-Validation, Data Leakage Prevention, Bias-Variance Trade-offs, C++\\
-\textbf{MLOps, Data \& Cloud APIs:} SQL (PostgreSQL, MySQL), ETL/ELT Pipelines, FastAPI, Flask, Docker, AWS (ECS, SQS, S3), MLflow, Weights \& Biases (W\&B), Model CI/CD, Drift Monitoring, Git, PyTest
+\textbf{Deep Learning:} PyTorch, TensorFlow, JAX, Hugging Face, Transformers, Swin Transformer, Grad-CAM/XAI, Computer Vision\\
+\textbf{Applied ML:} Classification, Forecasting, Fraud Detection, Recommendation Systems, NLP, Model Evaluation\\
+\textbf{Optimization \& Serving:} ONNX Runtime, Graph Fusion, INT8 Quantization, FastAPI, Flask, Docker, AWS (ECS, SQS, S3)\\
+\textbf{Data \& MLOps:} Python, SQL, PostgreSQL, ETL Pipelines, Weights \& Biases, GitHub Actions CI/CD, Pytest, C/C++
 
 \section*{Professional Experience}
 \noindent
 \textbf{SparkTech Agency} \hfill Dhaka, Bangladesh\\
-\textit{Mid-Level Software \& AI Systems Engineer} \hfill Sept 2025 - Present
+\textit{Mid-Level AI Engineer (promoted from Junior AI Engineer, Jul 2026)} \hfill Sept 2025 - Present
 \begin{itemize}
-    \item Directed a 4-engineer team owning \textbf{20+ production ML and AI systems} end to end, packaging predictive models and data pipelines into containerized FastAPI services integrated with SQL databases.
-    \item Implemented MLOps workflows covering MLflow/W\&B experiment tracking, model versioning, offline/online A/B evaluation, drift monitoring, and automated CI/CD retraining, cutting deploy times by \textbf{40\%}.
+    \item Lead a 3-4 engineer team that has shipped \textbf{20+ production AI systems} for U.S. and European clients (OCR pipelines, NLP, computer vision, RAG search), from model design through client delivery.
+    \item Built CI evaluation gates for model outputs using curated test sets, retrieval precision/recall thresholds, \textbf{Pydantic} schema validation and fallback handling, catching regressions before release.
+    \item Cut model and microservice deployment time by \textbf{40\%} with multi-stage Docker builds, GitHub Actions CI/CD, AWS deployments and Weights \& Biases experiment tracking.
 \end{itemize}
 \vspace{0.5pt}
 \noindent
 \textbf{bdCalling Academy} \hfill Dhaka, Bangladesh\\
 \textit{Machine Learning Instructor (Part-Time)} \hfill Nov 2026 - Present
 \begin{itemize}
-    \item Teach applied machine learning covering feature engineering, regularization, bias-variance analysis, forecasting, PyTorch/TensorFlow modeling, SQL pipelines, and FastAPI/Docker deployment.
-\end{itemize}
-\vspace{0.5pt}
-\noindent
-\textbf{GUB Mars Rover Team} \hfill Dhaka, Bangladesh\\
-\textit{Software Engineer - Telemetry \& Predictive Systems} \hfill May 2024 - Aug 2025
-\begin{itemize}
-    \item Built low-latency \textbf{Python and C/C++} sensor telemetry pipelines, numerical filtering, and real-time time-series anomaly detection over POSIX sockets for the CLADOS Mars rover (\textbf{6th Worldwide, 1st in Asia}).
+    \item Teach supervised and unsupervised ML, forecasting, data cleaning, model evaluation, PyTorch/TensorFlow, SQL pipelines and FastAPI/Docker deployment to cohorts of aspiring ML engineers.
 \end{itemize}
 \vspace{0.5pt}
 \noindent
 \textbf{Freelance AI \& Software Engineer} \hfill Dhaka / Remote\\
-\textit{Machine Learning \& Python Developer} \hfill Jan 2023 - Jun 2025
+\textit{Machine Learning \& Backend Developer} \hfill Jan 2023 - Jun 2025
 \begin{itemize}
-    \item Delivered end-to-end regression, classification, forecasting, and NLP models over large messy client SQL datasets, shipping validated pipelines via tested FastAPI/Flask APIs across 2.5 years.
+    \item Built classification, forecasting and NLP models on client data for international clients, with SQL ETL pipelines feeding them and FastAPI/Flask APIs serving them in production.
+\end{itemize}
+
+\section*{Open Source \& Research}
+\noindent
+\textbf{TypoFormer - Transformer Trained from Scratch} \hfill \href{https://huggingface.co/fahiiim/TypoFormer}{huggingface.co} $\vert$ \href{https://github.com/fahiiim/TyPoTaKer}{github.com}
+\begin{itemize}
+    \item Trained a \textbf{94M-parameter} character-aware Transformer (RoPE, grouped-query attention, SwiGLU, RMSNorm) in PyTorch for grammar correction and autocomplete.
+    \item Cut CPU inference to \textbf{9.97ms} (3.8$\times$ faster, $\sim$70\% less RAM than FP32) with ONNX Runtime graph fusion and dynamic INT8 quantization; released ONNX and safetensors weights publicly.
 \end{itemize}
 \vspace{0.5pt}
+\noindent
+\textbf{NeuroGebra - Symbolic-Neural Python Framework} \hfill \href{https://pypi.org/project/neurogebra/}{pypi.org} $\vert$ \href{https://neurogebra.readthedocs.io}{neurogebra.readthedocs.io}
+\begin{itemize}
+    \item Designed and published a framework that compiles and visualizes math and execution graphs alongside PyTorch and TensorFlow, reaching \textbf{15k+ PyPI downloads} across 23 releases since Feb 2026.
+\end{itemize}
+\vspace{0.5pt}
+\noindent
+\textbf{Thesis - Swin Transformer \& Explainable AI for Medical Imaging} \hfill \href{https://github.com/fahiiim/Thesis}{github.com}
+\begin{itemize}
+    \item Trained a Swin Transformer in PyTorch for medical image classification and used Grad-CAM attribution maps to show which image regions drive each prediction.
+\end{itemize}
 
 \section*{Live Projects}
 \noindent
-\textbf{RatedDocs - Fraud Review Detection, Recommender \& Computer Vision} \hfill \href{https://rateddocs.com}{rateddocs.com}
+\textbf{RatedDocs - ML for a Healthcare Marketplace} \hfill \href{https://rateddocs.com}{rateddocs.com}
 \begin{itemize}
-    \item Built a supervised ML \textbf{fraud review detection} classifier, a personalized \textbf{recommendation system}, and an OpenCV/CV transformation pipeline served via PostgreSQL and async FastAPI ($<$120ms latency).
+    \item Built a fraudulent-review detection classifier and a recommendation system matching international patients with verified clinics by procedure, budget and destination.
+    \item Built a computer vision smile-preview pipeline (facial landmark alignment, dental transformation rendering) behind async FastAPI services holding sub-120ms API latency.
 \end{itemize}
 \vspace{0.5pt}
 \noindent
-\textbf{RightRoute - Patent-Pending AI-Processing \& Batch/API Pipeline} \hfill \href{https://getrightroute.app}{getrightroute.app}
+\textbf{RightRoute - Permit Document Extraction (Patent-Pending)} \hfill \href{https://getrightroute.app}{getrightroute.app}
 \begin{itemize}
-    \item Architected a \textbf{Patent-Pending AI-processing solution} pairing sub-120ms FastAPI endpoints with fault-tolerant AWS SQS/ECS batch workers to clean noisy records at \textbf{99\% extraction precision}.
+    \item Built the engine that turns complex U.S. permit documents into structured route data with \textbf{AWS Textract}, custom OCR parsing and validation, reaching \textbf{99\% extraction accuracy} on live commercial workloads, served by FastAPI with async SQS/ECS/S3 batch workers.
 \end{itemize}
-\vspace{0.5pt}
-\noindent
-\textbf{Thesis: Swin Transformer \& Grad-CAM Explainable AI (XAI)}
-\begin{itemize}
-    \item Trained and evaluated a \textbf{Swin Transformer} in PyTorch for fine-grained image perception, integrating Grad-CAM feature attribution maps to localize spatial decision boundaries and verify model robustness.
-\end{itemize}
-\vspace{0.5pt}
-
-\section*{Open Source Contributions}
-\noindent
-\textbf{TypoFormer (TyPoTaKer) - Model Training \& INT8 Quantization} \hfill \href{https://huggingface.co/fahiiim/TypoFormer}{huggingface.co} $\vert$ \href{https://github.com/fahiiim/TyPoTaKer}{github.com}
-\begin{itemize}
-    \item Trained a \textbf{94M-parameter} Transformer from scratch in PyTorch and cut CPU serving latency to \textbf{9.97ms} (3.8$\times$ speedup, $\sim$70\% RAM reduction vs.\ FP32) via ONNX Runtime graph fusion and dynamic INT8 quantization.
-\end{itemize}
-\vspace{0.5pt}
-\noindent
-\textbf{NeuroGebra - Open-Source Statistical \& Neural Graph Library} \hfill \href{https://pypi.org/project/neurogebra/}{pypi.org} $\vert$ \href{https://neurogebra.readthedocs.io}{neurogebra.readthedocs.io}
-\begin{itemize}
-    \item Published a Python numerical modeling and computational graph framework uniting PyTorch and TensorFlow workflows, adopted by \textbf{9,000+ researchers, engineers, and students} globally.
-\end{itemize}
-\vspace{0.5pt}
 
 \section*{Education}
 \noindent
@@ -124,8 +118,9 @@ Machine Learning Engineer with \textbf{3+ years of combined industry and freelan
 
 \section*{Certifications \& Awards}
 \begin{itemize}
-    \item \textbf{AWS Certified AI Practitioner} - Amazon Web Services (AWS) $\vert$ \textbf{HackerRank Certified Software Engineer} - ID: \href{https://www.hackerrank.com/certificates/23731ba77521}{23731ba77521}
-    \item \textbf{Honors \& Awards:} 1st Runner-Up, Comilla Univ.\ Data Science Hackathon (Nov 2024) $\vert$ Best Innovation Award for ViolaShield (Jan 2025) $\vert$ Finalist, NSU FutureBuilders \& BUBT AI Competition
+    \item \textbf{AWS Certified AI Practitioner} $\vert$ \textbf{HackerRank Certified Software Engineer} (\href{https://www.hackerrank.com/certificates/23731ba77521}{ID 23731ba77521})
+    \item \textbf{6th Worldwide, 1st in Asia}, Anatolian Rover Challenge 2026 - GUB Mars Rover Team (C/C++ \& Python telemetry)
+    \item 1st Runner-Up, Comilla Univ.\ Data Science Hackathon (2024) $\vert$ Best Innovation Award (2025) $\vert$ 2$\times$ Hackathon Finalist
 \end{itemize}
 
 \end{document}

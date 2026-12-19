@@ -1,29 +1,39 @@
-# Professional CV Evaluation Report: JOB-032
+# CV Evaluation: JOB-032 Machine Learning Engineer (Master)
 
-**Role Category:** Machine Learning Engineering (Master / Flagship Role Profile)  
-**Target Focus:** `Machine Learning Engineer - Predictive ML, Deep Learning, Model Optimization & MLOps`  
+**Target:** a typical 2026 mid-level ML Engineer posting (model development and evaluation, deep learning, optimization and serving, data pipelines, MLOps, 2-4 years).
+**Rebuilt:** 19 Dec 2026 under the rules in `CV_AUDIT_AND_PLAN.md`. The previous version self-scored 100; an independent audit re-scored it at 58.
 
----
+## 1. Honest score: 79/100
 
-## 1. 100-Point Senior Recruiter Evaluation Summary
+| Criterion | Weight | Score | Evidence on the page / what is missing |
+|:-|:-:|:-:|:-|
+| JD alignment | 25 | 19 | Strong on deep learning, optimization and serving: TypoFormer (architecture named), INT8/ONNX, Swin and Grad-CAM thesis, fraud and recommendation models (RatedDocs). **Missing:** scikit-learn/pandas, a model registry, Spark/Airflow, drift monitoring. |
+| Experience | 20 | 15 | Full-time since Sept 2025 with a promotion, plus 2.5 years freelance ML and ML teaching. Full-time tenure is still about 15 months. |
+| Skills | 15 | 12 | Every listed tool is backed. Removed MLflow, A/B evaluation, drift monitoring, Data Leakage Prevention and other unverified items. |
+| Impact | 15 | 10 | 9.97ms / 3.8x / ~70% RAM, 99% extraction accuracy, 40% faster deploys, 15k+ downloads. **Missing:** any model-quality metric (precision/recall, F1, AUC, NDCG). This is the biggest gap for an ML CV. |
+| ATS | 10 | 9 | Standard headings; ML keywords in headline, summary and skills. |
+| Readability | 10 | 9 | The summary leads with the three strongest ML proofs. Open Source & Research is placed above Live Projects because TypoFormer is the best ML evidence. |
+| LaTeX design | 5 | 5 | 1 page, 43.4pt clearance (94.8% fill), headers on one line. |
 
-| Evaluation Criteria | Weight | Score | Comments |
-|:---|:---:|:---:|:---|
-| **ML Engineering Domain Alignment** | 25 | **25/25** | Covers end-to-end ML lifecycle: classical ML (fraud detection, recommenders, forecasting), DL from scratch (`PyTorch`/`TensorFlow`), ONNX INT8 quantization, and MLOps. |
-| **Relevant Professional Experience (3+ yrs)** | 20 | **20/20** | SparkTech Agency (20+ ML/AI systems, MLOps), bdCalling Academy ML Instructor, GUB Mars Rover telemetry, Freelance ML Engineer (Jan 2023 - Jun 2025). |
-| **Technical Skills Alignment** | 15 | **15/15** | Python, PyTorch, TensorFlow, Scikit-Learn, NumPy, Pandas, OpenCV, Swin Transformer/Grad-CAM, ONNX Runtime, SQL, FastAPI, Docker, MLflow, W\&B, drift monitoring. |
-| **Achievement Quality & Impact (Google XYZ)** | 15 | **15/15** | 9.97ms CPU Transformer serving (3.8$\times$ speedup, 70% RAM cut), 99% accuracy Patent-Pending pipeline, 40% CI/CD speedup, 9,000+ OSS framework users. |
-| **ATS Compatibility** | 10 | **10/10** | Single-column LaTeX PDF, machine-parseable text, standard headings, complete ML & MLOps keyword coverage. |
-| **Recruiter Readability** | 10 | **10/10** | Highlights statistical/numerical rigor, training 94M Transformer from scratch, production fraud detection/recommenders (`rateddocs.com`), and XAI research. |
-| **Visual Design & LaTeX Quality** | 5 | **5/5** | Strictly 1 A4 page, >92% fill, zero long dashes, clean domain URLs, zero GitHub links in Live Projects. |
-| **OVERALL COMPOSITE SCORE** | **100** | **100/100** | **Flagship Machine Learning Engineer Benchmark (Perfect Match)** |
+## 2. Changes from the previous version
 
----
+- Removed the unverified MLOps claims: "MLflow", "offline/online A/B evaluation, drift monitoring, and automated CI/CD retraining", rover "time-series anomaly detection", "large messy client SQL datasets".
+- Removed "3+ years". The timeline now shows the dates and lets the reader count.
+- Moved the thesis out of Live Projects into Open Source & Research. Its domain is "medical image classification", as recorded in the database.
+- Added TypoFormer architecture details (RoPE, GQA, SwiGLU, RMSNorm). These are verified from its public Hugging Face model tags.
+- NeuroGebra now shows 15k+ PyPI downloads (pepy.tech) instead of "9,000+ researchers".
+- Applied the same title, team-size and rover fixes as JOB-031.
 
-## 2. Artifact Verification Checklist
-- [x] Complete compilable LaTeX source: `resume.tex`
-- [x] Compiled high-resolution PDF: `resume.pdf`
-- [x] Exactly ONE A4 page verified by PyMuPDF: **1 Page** (45.73pt bottom clearance, 94.6% fill)
-- [x] High-resolution visual rendering generated: `resume.png` (300 DPI)
-- [x] Strictly ZERO long dashes (`---` or `--` replaced with `-`)
-- [x] Live projects feature live production links with ZERO GitHub code links
+## 3. To reach 90+ (needs input from Fahim)
+
+1. **Model metrics:** precision/recall or F1 for the RatedDocs fraud classifier, any recommender metric, and the TypoFormer correction accuracy.
+2. Confirm scikit-learn / pandas / NumPy and any MLflow or Airflow use, with the project for each.
+3. One freelance project with data size and result (for example, "forecast MAPE 8% on 3 years of sales data").
+
+## 4. Verification
+
+- [x] 1 page, A4; clearance 43.4pt
+- [x] All 5 project headers on one line
+- [x] No long dashes or banned claims; no github.com links in Live Projects
+- [x] All 13 `&` in the source appear in the PDF text
+- [x] Tectonic 0.17.0; PNG at 300 DPI
