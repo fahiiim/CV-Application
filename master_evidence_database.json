@@ -1,4 +1,9 @@
 {
+  "_meta": {
+    "last_audit": "2026-12-19",
+    "rule": "Every claim on a CV must trace to this file. Tools not in skills_verified, and phrases in cv_rules.json, must not appear on a CV. Metrics stay on the project they belong to.",
+    "sources": "Fields marked source=AGENTS.md were stated by Fahim in AGENTS.md before this audit; fields marked source=public were checked on the public web on the date given."
+  },
   "candidate": {
     "full_name": "Md. Fahim Sarker Mridul",
     "email": "fahimsarker0805@gmail.com",
@@ -14,7 +19,7 @@
       "institution": "Green University of Bangladesh",
       "degree": "Bachelor of Science in Computer Science & Engineering",
       "major": "Artificial Intelligence and Machine Learning",
-      "dates": "Feb 2022 – Jan 2026",
+      "dates": "Feb 2022 - Jan 2026",
       "location": "Dhaka, Bangladesh",
       "focus": "Deep Learning, Transformer Architectures, Computer Vision (Swin Transformer + XAI), Systems Engineering",
       "completion_status": "Completed January 2026"
@@ -58,14 +63,14 @@
   "professional_experience": [
     {
       "company": "SparkTech Agency",
-      "role": "Mid-Level AI / Software & AI Systems Engineer",
+      "role": "Mid-Level AI Engineer",
       "promotion": "Promoted from Junior AI Engineer, July 2026 (within 10 months)",
-      "dates": "Sept 2025 – Present",
+      "dates": "Sept 2025 - Present",
       "location": "Dhaka, Bangladesh",
       "bullets": [
         {
-          "text": "Directed a 3–4-engineer team shipping 20+ production AI, search, and backend systems (RAG, OCR pipelines, NLP, CV) from design to client delivery.",
-          "xyz": "Delivered 20+ client production systems across US and European clients by leading a team of 3-4 engineers across full software development lifecycles.",
+          "text": "Directed a 3-4 engineer team shipping 20+ production AI, search, and backend systems (RAG, OCR pipelines, NLP, CV) from design to client delivery.",
+          "xyz": "Delivered 20+ production systems for U.S. and European clients by leading a team of 3-4 engineers across the full software development lifecycle.",
           "categories": [
             "leadership",
             "client-delivery",
@@ -76,7 +81,7 @@
         },
         {
           "text": "Built evaluation and validation workflows for RAG responses, including curated test datasets, retrieval metrics, structured-output validation, and fallback handling.",
-          "xyz": "Guaranteed 100% context-grounded responses and eliminated hallucinations by engineering automated CI regression harnesses, retrieval precision/recall thresholds, and Pydantic schema validation.",
+          "xyz": "Built CI regression gates for RAG responses (curated test sets, retrieval precision/recall thresholds, Pydantic structured-output validation, fallback handling) so regressions fail the build before release.",
           "categories": [
             "rag",
             "evaluation",
@@ -95,12 +100,14 @@
             "wandb"
           ]
         }
-      ]
+      ],
+      "cv_title_line": "Mid-Level AI Engineer (promoted from Junior AI Engineer, Jul 2026)",
+      "team_size": "3-4 engineers"
     },
     {
       "company": "bdCalling Academy",
       "role": "Machine Learning Instructor",
-      "dates": "Nov 2026 – Present",
+      "dates": "Nov 2026 - Present",
       "location": "Dhaka, Bangladesh",
       "bullets": [
         {
@@ -118,13 +125,13 @@
     },
     {
       "company": "GUB Mars Rover Team",
-      "role": "Software Engineer — Embedded C/C++ & Telemetry Systems",
-      "dates": "May 2024 – Aug 2025",
+      "role": "Software Engineer - Embedded C/C++ & Telemetry Systems",
+      "dates": "May 2024 - Aug 2025",
       "location": "Dhaka, Bangladesh",
       "bullets": [
         {
           "text": "Engineered low-latency C/C++ and Python serial telemetry daemons, multi-sensor fusion, and real-time control loops over POSIX sockets for the CLADOS Mars rover.",
-          "xyz": "Engineered low-latency C/C++ telemetry daemons and multi-sensor fusion algorithms over POSIX sockets, establishing the core technical foundation that placed 6th Worldwide and 1st in Asia at the 2026 Anatolian Rover Challenge.",
+          "xyz": "Engineered low-latency C/C++ and Python telemetry daemons and multi-sensor fusion over POSIX sockets for the CLADOS rover; the team placed 6th Worldwide and 1st in Asia at the 2026 Anatolian Rover Challenge.",
           "categories": [
             "systems",
             "cpp",
@@ -135,17 +142,18 @@
             "control-loops"
           ]
         }
-      ]
+      ],
+      "cv_placement_note": "The 2026 result comes after the Aug 2025 end date. Show it under Certifications & Awards, not as a bullet of this role, until Fahim confirms whether his software was used at the 2026 event."
     },
     {
       "company": "Freelance AI & Software Engineer",
       "role": "Freelance ML & Backend Developer",
-      "dates": "Jan 2023 – Jun 2025",
+      "dates": "Jan 2023 - Jun 2025",
       "location": "Dhaka / Remote",
       "bullets": [
         {
           "text": "Delivered end-to-end ML models, predictive analytics, SQL data pipelines, and Python API deployments for international clients.",
-          "xyz": "Designed and deployed client machine learning, NLP, and backend API solutions across 2.5 years of freelance engineering prior to full-time industry leadership.",
+          "xyz": "Designed and deployed client ML, NLP, and backend API solutions across 2.5 years of freelance engineering (Jan 2023 - Jun 2025).",
           "categories": [
             "freelance",
             "ml",
@@ -154,7 +162,10 @@
             "apis"
           ]
         }
-      ]
+      ],
+      "always_include": true,
+      "why": "Without it the page shows about 15 months of experience; with it, Jan 2023 onward.",
+      "source_extra": "AGENTS.md: classification/forecasting, SQL ETL, FastAPI/Flask APIs"
     }
   ],
   "flagship_projects": [
@@ -190,7 +201,9 @@
         "python",
         "performance",
         "sqlite-turso"
-      ]
+      ],
+      "retired": true,
+      "retired_note": "Do not feature on new CVs (AGENTS.md rule). Its BM25/libSQL/Bloom-filter details must not be moved onto other projects."
     },
     {
       "name": "TypoFormer (TyPoTaKer)",
@@ -217,7 +230,23 @@
         "quantization",
         "low-latency",
         "inference-optimization"
-      ]
+      ],
+      "architecture": [
+        "RoPE",
+        "grouped-query attention",
+        "SwiGLU",
+        "RMSNorm",
+        "character-aware"
+      ],
+      "public_metrics": {
+        "huggingface_downloads_all_time": 923,
+        "released_formats": [
+          "ONNX",
+          "safetensors"
+        ],
+        "checked": "2026-12-19",
+        "source": "public (Hugging Face model API tags)"
+      }
     },
     {
       "name": "NeuroGebra",
@@ -236,7 +265,7 @@
         "doi": "Zenodo DOI"
       },
       "bullets": [
-        "Architected and published an open-source symbolic-neural framework for real-time mathematical and execution-graph compilation and visualization, adopted by 9,000+ researchers, students, and engineers globally as a PyTorch/TensorFlow companion tool."
+        "Architected and published an open-source symbolic-neural framework that compiles and visualizes mathematical and execution graphs alongside PyTorch/TensorFlow; 15k+ PyPI downloads across 23 releases since Feb 2026."
       ],
       "categories": [
         "open-source",
@@ -246,6 +275,16 @@
         "math",
         "visualization",
         "community-impact"
+      ],
+      "public_metrics": {
+        "pypi_downloads_total": "15k (pepy.tech badge)",
+        "releases": 23,
+        "first_release": "2026-02-08",
+        "checked": "2026-12-19",
+        "source": "public"
+      },
+      "removed_claims": [
+        "adopted by 9,000+ researchers, students, and engineers (downloads are not users; replaced with the checkable download count)"
       ]
     },
     {
@@ -274,7 +313,13 @@
         "fastapi",
         "production",
         "nlp"
-      ]
+      ],
+      "infra": {
+        "detail": "Async AWS SQS/ECS/S3 workers",
+        "source": "AGENTS.md"
+      },
+      "metric_rules": "99% extraction accuracy belongs here. The '<120ms' latency belongs to Daily Storybook AI and RatedDocs, not RightRoute.",
+      "open_question": "Who holds the patent (client or Fahim)? Until confirmed, write 'Patent-Pending' in the project title, not 'my patent'."
     },
     {
       "name": "Casezys Legal RAG Assistant",
@@ -292,7 +337,7 @@
         "github": "https://github.com/fahiiim/Legal-Chatbot"
       },
       "bullets": [
-        "Engineered a production legal RAG search engine over U.S. federal and Michigan statutory corpora using deterministic AST-style article-level structural chunking, FAISS dense vector indexing, and strict span-grounded citation verification, achieving 100% answer relevance and zero hallucination."
+        "Engineered a production legal RAG search engine over U.S. federal and Michigan statutory corpora using deterministic article-level structural chunking, FAISS dense vector indexing, and span-level citation verification, so every answer cites the statute text it relies on."
       ],
       "categories": [
         "rag",
@@ -301,6 +346,9 @@
         "faiss",
         "fastapi",
         "legal-tech"
+      ],
+      "removed_claims": [
+        "100% answer relevance and zero hallucination (unmeasurable absolute; removed 2026-12-19)"
       ]
     },
     {
@@ -329,7 +377,8 @@
         "fastapi",
         "async-queues",
         "scalability"
-      ]
+      ],
+      "metric_rules": "The SQS dead-letter/ECS/S3 decoupling and <120ms result belong to this project."
     },
     {
       "name": "Swedish Citizenship Test AI (Ta Pass)",
@@ -379,7 +428,8 @@
         "xai",
         "swin-transformer",
         "research"
-      ]
+      ],
+      "domain_rule": "Medical image classification. Do not relabel the domain (e.g. 'industrial defect inspection') to match a JD."
     },
     {
       "name": "FastAPI is All You Need",
@@ -440,7 +490,8 @@
         "recommendation-system",
         "python",
         "cloud"
-      ]
+      ],
+      "missing_metrics": "No precision/recall/F1 for the fraud classifier and no recommender metric yet. Ask Fahim; never invent."
     },
     {
       "name": "GoCustify",
@@ -473,7 +524,32 @@
         "voice-ai",
         "telephony",
         "automation"
-      ]
+      ],
+      "telephony_details": {
+        "items": [
+          "Telnyx SIP/VoIP dual WebSocket bridging",
+          "8 kHz G.711 mu-law audio streaming",
+          "IVREngine with early DTMF barge-in",
+          "sentence-level TTS chunking for low time-to-first-audio",
+          "call disposition analytics"
+        ],
+        "source": "AGENTS.md"
+      },
+      "frontend_stack": {
+        "items": [
+          "React 18/19",
+          "TypeScript",
+          "Tailwind CSS",
+          "Vite",
+          "Zustand",
+          "Recharts/Chart.js/Ant Design admin dashboards",
+          "RBAC auth",
+          "PostgreSQL migrations",
+          "Stripe/Calendar/webhook automation",
+          "Vitest/Playwright"
+        ],
+        "source": "AGENTS.md"
+      }
     }
   ],
   "supplemental_projects": [
@@ -488,5 +564,119 @@
       "source": "User-provided role; public website product descriptions",
       "notes": "No dates, implementation details, model/provider choices, metrics, or individual deliverables provided. Do not infer."
     }
+  ],
+  "skills_verified": {
+    "Languages": {
+      "Python": "all projects",
+      "C/C++": "GUB Mars Rover",
+      "SQL": "Freelance, bdCalling",
+      "TypeScript": "GoCustify, RatedDocs",
+      "Bash": "(general)"
+    },
+    "ML & Deep Learning": {
+      "PyTorch": "TypoFormer, Thesis, NeuroGebra",
+      "TensorFlow": "NeuroGebra, bdCalling",
+      "JAX": "NeuroGebra",
+      "Hugging Face": "TypoFormer",
+      "Transformer architectures (RoPE, GQA, SwiGLU, RMSNorm)": "TypoFormer",
+      "Swin Transformer": "Thesis",
+      "Grad-CAM / XAI": "Thesis",
+      "Computer vision": "RatedDocs, Thesis",
+      "NLP": "Freelance, RightRoute",
+      "Classification": "Freelance, RatedDocs",
+      "Forecasting": "Freelance, bdCalling",
+      "Fraud detection": "RatedDocs",
+      "Recommendation systems": "RatedDocs",
+      "Supervised / unsupervised ML": "bdCalling",
+      "Model evaluation": "SparkTech, bdCalling"
+    },
+    "Optimization & Serving": {
+      "ONNX Runtime": "TypoFormer",
+      "INT8 quantization": "TypoFormer",
+      "Graph fusion": "TypoFormer",
+      "FastAPI": "SparkTech, RatedDocs, GoCustify, Ta Pass, Daily Storybook",
+      "Flask": "Freelance (AGENTS.md)"
+    },
+    "LLM, RAG & Voice": {
+      "OpenAI API": "RightRoute, Casezys",
+      "AWS Bedrock": "Daily Storybook",
+      "LangChain": "Casezys",
+      "FAISS": "Casezys",
+      "Structural chunking": "Casezys",
+      "Citation verification": "Casezys",
+      "RAG evaluation (retrieval precision/recall)": "SparkTech",
+      "Pydantic": "SparkTech, RatedDocs, GoCustify",
+      "Telnyx SIP/VoIP": "GoCustify",
+      "WebSocket audio streaming": "GoCustify",
+      "IVR / DTMF": "GoCustify",
+      "TTS chunking": "GoCustify",
+      "Speech-to-text": "RightRoute",
+      "AWS Textract": "RightRoute"
+    },
+    "Data, Cloud & MLOps": {
+      "PostgreSQL": "RatedDocs, GoCustify, Ta Pass, Daily Storybook",
+      "Redis": "RatedDocs",
+      "SQLAlchemy": "FastAPI handbook",
+      "Docker": "SparkTech, Ta Pass",
+      "GitHub Actions CI/CD": "SparkTech",
+      "AWS ECS/SQS/S3": "Daily Storybook, RightRoute (AGENTS.md)",
+      "Weights & Biases": "SparkTech",
+      "Pytest": "Ta Pass",
+      "ETL pipelines": "Freelance",
+      "POSIX sockets / Linux": "GUB Mars Rover"
+    },
+    "Frontend (AGENTS.md)": {
+      "React": "GoCustify, RatedDocs",
+      "Tailwind CSS": "RatedDocs, GoCustify",
+      "Vite": "GoCustify",
+      "Zustand": "GoCustify",
+      "Recharts / Chart.js / Ant Design": "GoCustify",
+      "Vitest / Playwright": "GoCustify",
+      "Stripe": "GoCustify"
+    }
+  },
+  "skills_pending_confirmation": {
+    "note": "Never put these on a CV until Fahim confirms the project where he used each one. Move confirmed items into skills_verified with the project name.",
+    "items": [
+      "MLflow",
+      "Kubernetes",
+      "LangGraph",
+      "LangSmith",
+      "Langfuse",
+      "Qdrant",
+      "pgvector",
+      "Pinecone",
+      "Celery",
+      "Grafana",
+      "Node.js",
+      "Django",
+      "ROS 2",
+      "TensorRT",
+      "YOLO",
+      "A/B testing",
+      "drift monitoring",
+      "NDCG / MRR",
+      "Gemini API",
+      "Anthropic API",
+      "AWS Lambda",
+      "AWS EC2",
+      "GCP",
+      "DVC",
+      "Scikit-learn",
+      "Pandas",
+      "NumPy",
+      "Airflow",
+      "Kafka",
+      "Spark",
+      "fine-tuning"
+    ]
+  },
+  "open_questions_for_fahim": [
+    "Model metrics: precision/recall/F1 for the RatedDocs fraud classifier, any recommender metric, TypoFormer correction accuracy, freelance model results.",
+    "Which tools in skills_pending_confirmation have you really used, and in which project?",
+    "Were GoCustify, Casezys, RightRoute and RatedDocs built at SparkTech (client work) or freelance?",
+    "Was your rover software used at the 2026 Anatolian Rover Challenge after you left in Aug 2025?",
+    "Exact SparkTech job title as on your contract or LinkedIn.",
+    "Who holds the RightRoute patent filing?"
   ]
 }
