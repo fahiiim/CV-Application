@@ -12,7 +12,11 @@
     "portfolio": "https://fahimsarker.netlify.app",
     "github": "https://github.com/fahiiim",
     "linkedin": "https://linkedin.com/in/fahim153",
-    "relocation_pref": "Open to Relocation (San Francisco / Zurich / Singapore) & Remote (CET / Worldwide)"
+    "relocation_pref": "Open to Relocation (San Francisco / Zurich / Singapore) & Remote (CET / Worldwide)",
+    "work_mode": {
+      "value": "Available for both remote and onsite work; state the mode(s) the job post offers, e.g. 'Open to Remote or Onsite'.",
+      "source": "Fahim, chat 2026-12-19"
+    }
   },
   "education": [
     {
@@ -250,7 +254,7 @@
     },
     {
       "name": "NeuroGebra",
-      "subtitle": "Open-Source Symbolic-Neural Framework",
+      "subtitle": "Open-Source Symbolic-Neural ML Framework",
       "tech": [
         "Python",
         "PyTorch",
@@ -265,7 +269,7 @@
         "doi": "Zenodo DOI"
       },
       "bullets": [
-        "Architected and published an open-source symbolic-neural framework that compiles and visualizes mathematical and execution graphs alongside PyTorch/TensorFlow; 15k+ PyPI downloads across 23 releases since Feb 2026."
+        "Designed and published an open-source symbolic-neural ML framework that compiles and visualizes mathematical and execution graphs alongside PyTorch/TensorFlow; 15k+ PyPI downloads across 23 releases since Feb 2026."
       ],
       "categories": [
         "open-source",
@@ -285,7 +289,8 @@
       },
       "removed_claims": [
         "adopted by 9,000+ researchers, students, and engineers (downloads are not users; replaced with the checkable download count)"
-      ]
+      ],
+      "type_rule": "NeuroGebra is an ML framework (not a 'Python framework'). Fahim, chat 2026-12-19."
     },
     {
       "name": "RightRoute",
@@ -319,7 +324,11 @@
         "source": "AGENTS.md"
       },
       "metric_rules": "99% extraction accuracy belongs here. The '<120ms' latency belongs to Daily Storybook AI and RatedDocs, not RightRoute.",
-      "open_question": "Who holds the patent (client or Fahim)? Until confirmed, write 'Patent-Pending' in the project title, not 'my patent'."
+      "open_question": "Who holds the patent (client or Fahim)? Until confirmed, write 'Patent-Pending' in the project title, not 'my patent'.",
+      "fahim_role": {
+        "value": "AI and backend developer (built both the AI components and the backend services)",
+        "source": "Fahim, chat 2026-12-19"
+      }
     },
     {
       "name": "Casezys Legal RAG Assistant",
@@ -349,7 +358,11 @@
       ],
       "removed_claims": [
         "100% answer relevance and zero hallucination (unmeasurable absolute; removed 2026-12-19)"
-      ]
+      ],
+      "fahim_role": {
+        "value": "AI and backend developer (built both the AI components and the backend services)",
+        "source": "Fahim, chat 2026-12-19"
+      }
     },
     {
       "name": "Daily Storybook AI",
@@ -403,7 +416,11 @@
         "testing",
         "ci-cd",
         "production"
-      ]
+      ],
+      "fahim_role": {
+        "value": "AI and backend developer (built both the AI components and the backend services)",
+        "source": "Fahim, chat 2026-12-19"
+      }
     },
     {
       "name": "Thesis: Vision Transformer & Explainable AI (XAI)",
@@ -491,7 +508,11 @@
         "python",
         "cloud"
       ],
-      "missing_metrics": "No precision/recall/F1 for the fraud classifier and no recommender metric yet. Ask Fahim; never invent."
+      "missing_metrics": "No precision/recall/F1 for the fraud classifier and no recommender metric yet. Ask Fahim; never invent.",
+      "fahim_role": {
+        "value": "AI and backend developer (built both the AI components and the backend services)",
+        "source": "Fahim, chat 2026-12-19"
+      }
     },
     {
       "name": "GoCustify",
@@ -549,6 +570,10 @@
           "Vitest/Playwright"
         ],
         "source": "AGENTS.md"
+      },
+      "fahim_role": {
+        "value": "AI and backend developer (built both the AI components and the backend services)",
+        "source": "Fahim, chat 2026-12-19"
       }
     }
   ],
