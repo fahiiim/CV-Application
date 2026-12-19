@@ -13,7 +13,7 @@
 | Impact | 15 | 11 | 20+ systems, 40% faster deploys, 99% extraction accuracy, 9.97ms / 3.8x, 15k+ PyPI downloads. **Missing:** LLM-quality numbers (answer accuracy, retrieval recall, time-to-first-audio in ms) and business outcomes. |
 | ATS | 10 | 9 | Single column, standard headings, keywords in headline, summary and first job. |
 | Readability | 10 | 9 | Top third states role, years and scale in 3 lines. Removed absolute claims and the 2025/2026 rover date clash. |
-| LaTeX design | 5 | 5 | 1 page, 42.9pt clearance (94.9% fill), headers on one line, no long dashes. |
+| LaTeX design | 5 | 5 | 1 page, 42.3pt clearance (95.0% fill), headers on one line, no long dashes. |
 
 ## 2. Changes from the previous version
 
@@ -34,9 +34,10 @@
 ## 4. Verification
 
 - [x] 1 page, A4 (pdfinfo)
-- [x] Clearance 42.9pt (target 25 - 45)
+- [x] Clearance 42.3pt (target 25 - 45)
 - [x] All 6 project headers on one line (pdftotext word y-coordinates)
 - [x] No `--`, em or en dashes; no "100%" or "zero hallucination" claims
 - [x] No github.com links in Live Projects
 - [x] All 13 `&` in the source appear in the PDF text
 - [x] Compiled with Tectonic 0.17.0 (two-pass equivalent); PNG rendered at 300 DPI
+- [x] No ligature glyphs in the PDF text (ATS-safe; 19 Dec 2026 template fix)
