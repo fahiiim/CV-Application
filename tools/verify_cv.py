@@ -151,6 +151,9 @@ def verify(d, compile_first=True):
     flat = re.sub(r"\s+", " ", text)
     if body_nc.count(r"\&") > text.count("&"):
         F(f"& lost in PDF: {body_nc.count(chr(92) + '&')} in source, {text.count('&')} in PDF")
+    ligs = re.findall(r"\S*[ﬀ-ﬆ]\S*", text)
+    if ligs:
+        F(f"ligature glyphs in PDF text (ATS may misread them; add the no-ligature block from AGENTS.md): {', '.join(sorted(set(ligs))[:5])}")
     for label, pat in RULES["banned_phrases"].items():
         m = re.search(pat, text, re.I | re.M)
         if m:
